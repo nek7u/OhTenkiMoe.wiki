@@ -22,6 +22,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ### 2. お天気ビューアー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/viewer.png)
+> 💡  画像の拡大・縮小はダブルクリック  
 
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
@@ -30,7 +31,7 @@ SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`
 
 ### 使い方
 
-> 地点登録の方法  
+> 天気を表示したい場所を登録する方法  
 1. [Google Map](https://www.google.com/maps) をWebブラウザで開く  
 2. 地図上で設定したい地点をマウスで右クリックし、座標（緯度・経度）をクリップボードにコピー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location01.png)  
