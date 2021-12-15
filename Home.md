@@ -22,7 +22,6 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ### 2. お天気ビューアー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/viewer.png)
-> 💡  画像の拡大・縮小はダブルクリック  
 
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
