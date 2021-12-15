@@ -1,3 +1,7 @@
+* [ダウンロード](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)
+* [インストール](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB)
+* [スキンのロード](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E3%83%AD%E3%83%BC%E3%83%89)
+* [スキンの種類](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E7%A8%AE%E9%A1%9E)
 
 
 ## ダウンロード
