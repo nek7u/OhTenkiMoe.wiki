@@ -38,7 +38,7 @@ SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location02.png)  
 4. テキストエディタが開かれるので、`GEO_LOCATION8     =`に場所の名前を記入、`GEO_COORDINATE8   =`に先ほどコピーした座標を張り付ける  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location03.png)  
-5. 緯度と経度の数字の間にあるカンマのスペースを削除する `, `を`,`に  
+5. 緯度と経度の数字の間にあるカンマ後のスペースを削除する `, `を`,`に  
 6. ファイルを上書き保存する  
 7. OhTenkiMoeスキンを右クリックし、`登録地`からに新しい地点を選択する  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location04.png)  
