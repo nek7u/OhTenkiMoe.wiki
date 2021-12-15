@@ -12,4 +12,13 @@
 3. お天気アイコンNow(現在の天気)が表示されます  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.now.png)  
 
+## スキンの種類
+
+|a|b|c|
+|:-|:-|:-|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_daily.png)|お天気アイコン Daily<br />`Icon.Daily.1\Skin.ini`|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_now.png)|お天気アイコン Now<br />`Icon.Now.1\Skin.ini`|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|
+
+
 ## 天気を表示する地点を登録
