@@ -1,7 +1,7 @@
 [![Windows](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/master/w/images/misc/badge-windows10-11.svg)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/badge-rainmeter44gt.svg)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/badge-scalableskin.svg)](#) 
 
 <!--
-## 全般
+## 基本的なこと
 * Rainmeterとは
 * スキンとは
 ガジェット ウィジェット
@@ -20,11 +20,11 @@
 
 -->
 
-* [全般](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#%E5%85%A8%E8%88%AC)
+* [基本的なこと](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#%E5%85%A8%E8%88%AC)
 * [トラブルシューティング](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
 
 
-## 全般
+## 基本的なこと
 
 ## トラブルシューティング
 
