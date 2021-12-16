@@ -38,8 +38,9 @@ SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`
 3. お天気アイコンを右クリックし、メニューから`登録地`を左クリック、`登録地の編集`を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location02.png)  
 4. テキストエディタが開かれるので、`GEO_LOCATION8     =`に場所の名前を記入、`GEO_COORDINATE8   =`に先ほどコピーした座標を貼り付け  
-![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location03.png)  
 💡 緯度と経度の間にあるカンマ後のスペースを削除する `, `を`,`に  
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location03.png)  
+
 5. ファイルを上書き保存  
 7. お天気アイコンを右クリックし、`登録地`からに新しい地点を選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location04.png)  
