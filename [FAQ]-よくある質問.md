@@ -25,7 +25,7 @@
 
 ## 基本的なこと
 **Q. Rainmeterとは何ですか？**  
-**A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込み、デスクトップに設置することができます。無料で利用できるオープンソースソフトウェアです。  
+**A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込み、デスクトップに設置することができます。無料で利用できるオープンソース ソフトウェアです。  
 <details><summary>showcaseより</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_blueandsimple.png) 
@@ -46,7 +46,7 @@
 
 　  
 **Q. OhTenkiMoeとは何ですか？**  
-**A.** `週間天気`や`雨雲レーダー`をデスクトップに表示するためのRainmeter用スキンです。  
+**A.** `週間天気``雨雲レーダー`や`天気図`などをデスクトップに表示するためのRainmeter用スキンです。  
 
 ## トラブルシューティング
 
