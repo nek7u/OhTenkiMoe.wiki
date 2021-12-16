@@ -20,7 +20,7 @@
 
 -->
 
-* [基本的なこと](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#%E5%85%A8%E8%88%AC)
+* [基本的なこと](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E3%81%93%E3%81%A8)
 * [トラブルシューティング](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
 
 
