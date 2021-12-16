@@ -29,7 +29,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`  
 
 ### 使い方
-
+💡 スキンを`右クリック`して設定  
 <details><summary>場所を登録する方法</summary>
 
 1. [Google Map](https://www.google.com/maps) をWebブラウザで開く  
