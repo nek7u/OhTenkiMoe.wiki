@@ -9,7 +9,7 @@ A [Rainmeter](http://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.n
 
 Microsoft Windows で動作するデスクトップ カスタマイズツールです。  
 時計やリソースモニターなどデスクトップに常時表示することができます。  
-初めての方はこちらにあるデスクトップのスクリーンショットを参考にすると良いでしょう。 [reddit.com/r/Rainmeter/](https://www.reddit.com/r/Rainmeter/)  
+初めての方はこちら [reddit.com/r/Rainmeter/](https://www.reddit.com/r/Rainmeter/) にあるデスクトップのスクリーンショットを参考にすると良いでしょう。  
 
 > ## OhTenkiMoeとは  
 
@@ -30,7 +30,7 @@ SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`
 
 ### 使い方
 
-> 天気を表示したい場所を登録する方法  
+> 場所を登録する方法  
 1. [Google Map](https://www.google.com/maps) をWebブラウザで開く  
 2. 地図上で設定したい地点をマウスで右クリックし、座標（緯度・経度）をクリップボードにコピー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location01.png)  
@@ -39,10 +39,10 @@ SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`
 4. テキストエディタが開かれるので、`GEO_LOCATION8     =`に場所の名前を記入、`GEO_COORDINATE8   =`に先ほどコピーした座標を貼り付け  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location03.png)  
 5. 緯度と経度の数字の間にあるカンマ後のスペースを削除する `, `を`,`に  
-6. ファイルを上書き保存する  
+6. ファイルを上書き保存  
 7. OhTenkiMoeスキンを右クリックし、`登録地`からに新しい地点を選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location04.png)  
-8. スキンのツールチップから場所を確認します  
+8. スキンのツールチップから場所を確認  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
 
 ### 更新履歴  
