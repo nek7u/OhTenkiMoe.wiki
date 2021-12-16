@@ -42,7 +42,7 @@ SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location03.png)  
 
 5. ファイルを上書き保存  
-7. お天気アイコンを右クリックし、`登録地`からに新しい地点を選択  
+7. お天気アイコンを右クリックし、`登録地`からに新しい場所を選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location04.png)  
 6. お天気アイコンのツールチップから場所を確認  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
