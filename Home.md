@@ -54,7 +54,7 @@ SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`
 
 
 ### クレジット
-* [Rainmeter](http://www.rainmeter.net/)  
+* [Rainmeter](http://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [Community](https://forum.rainmeter.net/)  
 * [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
 * [Weather Icons](https://erikflowers.github.io/weather-icons/)  
 * [Material Icons](https://fonts.google.com/icons) by Google  
