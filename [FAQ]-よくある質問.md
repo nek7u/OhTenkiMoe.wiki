@@ -18,6 +18,9 @@
 ## 機能
 * 
 
+
+**Q. **
+**A.**
 -->
 
 * [基本的なこと](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E3%81%93%E3%81%A8)
@@ -34,6 +37,7 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_momento.png) 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_rime.png)  
 </details>
+
 
 ## トラブルシューティング
 
