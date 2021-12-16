@@ -25,6 +25,15 @@
 
 
 ## 基本的なこと
+**Q. Rainmeterとは何ですか？**  
+**A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込むことができます。  
+<details><summary>showcaseより</summary>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_blueandsimple.png) 
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_geometry.png)  
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_momento.png) 
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_rime.png)  
+</details>
 
 ## トラブルシューティング
 
