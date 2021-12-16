@@ -1,6 +1,6 @@
 [![Windows](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/master/w/images/misc/badge-windows10-11.svg)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/badge-rainmeter44gt.svg)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/badge-scalableskin.svg)](#) 
 
-# OhTenkiMoe - お天気アイコンとお天気ビューアー
+# OhTenkiMoe - お天気
 
 A [Rainmeter](http://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in **JAPAN**.  
 [Rainmeter](http://www.rainmeter.net/) is a desktop customization tool for Microsoft Windows.  
