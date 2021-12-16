@@ -26,7 +26,7 @@
 
 ## 基本的なこと
 **Q. Rainmeterとは何ですか？**  
-**A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込み、デスクトップに設置することができます。無料で利用できるオープンソース ソフトウェアです。  
+**A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込み、デスクトップに設置することができます。無料で利用できるオープンソース ソフトウェアです。 [Rainmeter.net](https://www.rainmeter.net/)  
 <details><summary>showcaseより</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_blueandsimple.png) 
