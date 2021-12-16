@@ -39,5 +39,5 @@
 5. ファイルを上書き保存  
 7. お天気アイコンを右クリックし、`登録地`からに新しい地点を選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location04.png)  
-6. スキンのツールチップから場所を確認  
+6. お天気アイコンのツールチップから場所を確認  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
