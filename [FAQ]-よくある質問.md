@@ -34,7 +34,7 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_rime.png)  
 </details>
 
-> その他、海外のユーザーが投稿してるデスクトップのスクリーンショット [reddit.com/r/Rainmeter](https://www.reddit.com/r/Rainmeter/)  
+> 海外のユーザーが投稿してるデスクトップのスクリーンショット [reddit.com/r/Rainmeter](https://www.reddit.com/r/Rainmeter/)  
 
 　  
 **Q. スキンとは何ですか？**  
