@@ -29,7 +29,7 @@
 
 ## 基本的なこと
 **Q. Rainmeterとは何ですか？**  
-**A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込み、デスクトップに設置することができます。 [reddit.com/r/Rainmeter](https://www.reddit.com/r/Rainmeter/)  
+**A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込み、デスクトップに設置することができます。  
 <details><summary>showcaseより</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_blueandsimple.png) 
@@ -38,8 +38,10 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/thumb_rime.png)  
 </details>
 
+> デスクトップのスクリーンショット [reddit.com/r/Rainmeter](https://www.reddit.com/r/Rainmeter/)  
+
 **Q. スキンとは何ですか？**  
-**A.** スマートフォンのホーム画面に設置するウィジェットの様なもの。Rainmeterではこれを`スキン`と呼びます。時計、アプリケーションランチャー、システムモニターなどのスキンがあります。プログラミングの知識がなくても、テキストエディタで手軽に制作できることから、世界中に多くのスキン製作者がいます。
+**A.** スマートフォンのホーム画面に設置するウィジェットの様なもの。Rainmeterではこれを`スキン`と呼びます。時計、アプリケーションランチャー、システムモニターなどのスキンがあります。プログラミングの知識がなくても、テキストエディタで手軽に制作できます。
 
 ## トラブルシューティング
 
