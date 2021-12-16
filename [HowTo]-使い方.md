@@ -15,7 +15,7 @@
 1. デスクトップ右下の![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/rainmeter24.png)をクリック  
 2. スキンタブのツリーで`OhTenkiMoe` > `Icon.Now.1` > `Skin.ini` を選択し、<kbd>ロード</kbd>をクリック
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/loading01.png)  
-3. お天気アイコンNow(現在の天気)が表示されます  
+3. お天気アイコン Now(現在の天気)が表示されます  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.now.png)  
 
 ## スキンの種類
@@ -31,13 +31,13 @@
 1. [Google Map](https://www.google.com/maps) をWebブラウザで開く  
 2. 地図上で設定したい地点をマウスで右クリックし、座標（緯度・経度）をクリップボードにコピー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location01.png)  
-3. OhTenkiMoeスキンを右クリックし、メニューから`登録地`を左クリック、`登録地の編集`を左クリック  
+3. お天気アイコンを右クリックし、メニューから`登録地`を左クリック、`登録地の編集`を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location02.png)  
 4. テキストエディタが開かれるので、`GEO_LOCATION8     =`に場所の名前を記入、`GEO_COORDINATE8   =`に先ほどコピーした座標を貼り付け  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location03.png)  
-5. 緯度と経度の数字の間にあるカンマ後のスペースを削除する `, `を`,`に  
-6. ファイルを上書き保存  
-7. OhTenkiMoeスキンを右クリックし、`登録地`からに新しい地点を選択  
+> 💡 緯度と経度の数字の間にあるカンマ後のスペースを削除する `, `を`,`に  
+5. ファイルを上書き保存  
+7. お天気アイコンを右クリックし、`登録地`からに新しい地点を選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location04.png)  
-8. スキンのツールチップから場所を確認  
+6. スキンのツールチップから場所を確認  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
