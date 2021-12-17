@@ -73,12 +73,10 @@
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_jwa.png)
 </details>
-
 <details><summary>ウエザーニュース</summary>
 
-![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_wni.png)
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_wni.png)
 </details>
-
 <details><summary>NHK</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_nhk.png)
