@@ -44,6 +44,10 @@
 **A.** インストールするスキン次第です。一般的にCPU使用率が高いのは`オーディオ ビジュアライザー`スキンです。あとは`アニメーション`効果を多く使ったスキンも負荷が高いでしょう。スキン自体はそれほど知識がなくても製作・配布できることから、製作者の技術・知識によるところも大きいです。見た目はいいけど負荷が高いスキンが多く存在するのも事実です。  
 
 　  
+**Q. Rainmeterはどこからダウンロードできますか？**  
+**A.** [こちら](https://www.rainmeter.net/)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/rainmeter/rainmeter?include_prereleases&label=Rainmeter&style=social)](https://www.rainmeter.net/)  
+
+　  
 ## OhTenkiMoeについて
 　  
 **Q. OhTenkiMoeとは何ですか？**  
