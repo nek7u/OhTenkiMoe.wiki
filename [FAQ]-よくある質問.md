@@ -69,10 +69,20 @@
 　  
 **Q. お天気ビューアーには何が表示できますか？**  
 **A.** 天気図・雨雲レーダー・天気予報など、お天気ビューアーの右クリックから選択できます。  
-<details><summary>tenki.jpの例</summary>
+<details><summary>tenki.jp</summary>
 
-![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_images.png)
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_jwa.png)
 </details>
+<details><summary>ウエザーニュース</summary>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_wni.png)
+</details>
+<details><summary>NHK</summary>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_nhk.png)
+</details>
+
+
 
 　  
 ## トラブルシューティング
