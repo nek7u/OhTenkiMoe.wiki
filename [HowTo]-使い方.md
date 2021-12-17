@@ -5,7 +5,7 @@
 * [場所を登録する方法](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E5%A0%B4%E6%89%80%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 
 ## ダウンロード
-[![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)  
+[こちら](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)   
 ## インストール
 1. ダウンロードした`OhTenkiMoe_xxxx-xx-xx.rmskin`ファイルをダブルクリック  
 2. スキンインストーラーで<kbd>インストール</kbd>ボタンをクリック  
