@@ -45,7 +45,7 @@
 
 　  
 **Q. Rainmeterはどこからダウンロードできますか？**  
-**A.** [rainmeter.net](https://www.rainmeter.net/)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/rainmeter/rainmeter?include_prereleases&label=Rainmeter&style=social)](https://www.rainmeter.net/)  
+**A.** [rainmeter.net](https://www.rainmeter.net/) からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/rainmeter/rainmeter?include_prereleases&label=Rainmeter&style=social)](https://www.rainmeter.net/)  
 
 　  
 ## OhTenkiMoeについて
