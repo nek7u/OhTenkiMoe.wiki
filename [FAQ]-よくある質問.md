@@ -57,7 +57,7 @@
 
 　 
 
-**Q. 天気のデータはどこを利用していますか？**  
+**Q. 天気はどこのデータを利用していますか？**  
 **A.**  お天気アイコン（週間天気・現在の天気）は [Weather.com](https://weather.com/weather/today/), お天気ビューアー（天気図・雨雲レーダーなど）は [tenki.jp](https://tenki.jp/), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/kishou-saigai/)  
 
 
