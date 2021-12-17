@@ -49,10 +49,16 @@
 ## OhTenkiMoeについて
 　  
 **Q. OhTenkiMoeとは何ですか？**  
-**A.** `週間天気` `雨雲レーダー`や`天気図`などをデスクトップに表示するためのRainmeter用スキンです。  
+**A.** `週間天気` `雨雲レーダー`や`天気図`などをデスクトップに表示するためのRainmeter用スキンです  
 <details><summary>プレビュー</summary>
 
 [![OhTenkiMoe Preview](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe_thumb.png)](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe.png)  
+
+|プレビュー|名前|機能|更新|
+|:-|:-|:-|:-|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_daily.png)|お天気アイコン **Daily**<br />`Icon.Daily.1\Skin.ini`|**週間天気予報**（表示日数：1～8日）<br />ツールチップに詳細データ|10分毎にデータを取得|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_now.png)|お天気アイコン **Now**<br />`Icon.Now.1\Skin.ini`|**現在の天気**<br />ツールチップに詳細データ|5分毎にデータを取得|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />💡 ダブルクリックで拡大・縮小|5分毎に画像を取得|
 </details>
 
 　 
