@@ -73,7 +73,7 @@
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_jwa.png)
 </details>
-<details><summary>ウエザーニュース</summary>
+<details><summary>ウェザーニュース</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_wni.png)
 </details>
