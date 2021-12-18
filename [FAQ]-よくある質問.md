@@ -89,7 +89,7 @@ Wallpaper: [mount_fuji_1920x1080](https://www.reddit.com/r/wallpapers/comments/g
 
 　  
 **Q. 地域や地点はどうやって設定しますか？**  
-**A.** [場所を登録する方法](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E5%A0%B4%E6%89%80%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95) を参照してください  
+**A.** お天気アイコンを右クリックし、`登録地`を左クリック、`登録地の編集`を左クリックします。詳しくは [場所を登録する方法](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E5%A0%B4%E6%89%80%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95) を参照してください  
 
 　  
 **Q. スキンのフォルダー`Icon.Daily.1`の`1`は何を意味してますか？**  
