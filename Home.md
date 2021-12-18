@@ -21,7 +21,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 > ## OhTenkiMoeとは  
 
 [Rainmeter](http://www.rainmeter.net/) 用のお天気スキン。  
-デスクトップに天気の週間予報や雨雲レーダーなどを表示します。
+デスクトップに週間天気や雨雲レーダーなどを表示します。
 
 ### 1. お天気アイコン  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.daily.png)
