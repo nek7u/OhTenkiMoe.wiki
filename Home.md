@@ -1,5 +1,12 @@
 [![Windows](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/master/w/images/misc/badge-windows10-11.svg)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/badge-rainmeter44gt.svg)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/badge-scalableskin.svg)](#) 
 
+[![](https://github.com/nek7u/OhTenkiMoe/blob/main/w/images/home/preview_ohtenkimoe_thumb.png)](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe.png)  
+<details><summary>wallpaper</summary>
+
+[mount_fuji_1920x1080](https://www.reddit.com/r/wallpapers/comments/gozs6h/mount_fuji_1920x1080/)
+</details>
+
+　  
 # OhTenkiMoe - お天気
 
 A [Rainmeter](http://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in **JAPAN**.  
