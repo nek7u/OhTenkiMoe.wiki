@@ -41,3 +41,5 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location04.png)  
 6. お天気アイコンのツールチップから場所を確認  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
+
+## スキンのサイズを変更する  
