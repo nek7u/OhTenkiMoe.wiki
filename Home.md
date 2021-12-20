@@ -67,5 +67,5 @@ SHA256 `fdf9fdd4be1063bd69837d5f20fb169be376047f010c5f470ea15d3d0f400558`
 * [Material Icons](https://fonts.google.com/icons) by Google  
 * [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams  
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
-* Weather data from [weather.com](https://weather.com/)
-* Weather images from [tenki.jp](https://tenki.jp), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/)  
+* Weather data by [weather.com](https://weather.com/)
+* Weather images by [tenki.jp](https://tenki.jp), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/)  
