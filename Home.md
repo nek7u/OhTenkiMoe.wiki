@@ -12,12 +12,14 @@
 A [Rainmeter](http://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in **JAPAN**.  
 [Rainmeter](http://www.rainmeter.net/) is a desktop customization tool for Microsoft Windows.  
 
+　  
 > ## Rainmeterとは  
 
 Microsoft Windows で動作するデスクトップ カスタマイズツールです。  
 時計やリソースモニターなどデスクトップに常時表示することができます。  
 初めての方はこちら [reddit.com/r/Rainmeter/](https://www.reddit.com/r/Rainmeter/) にあるデスクトップのスクリーンショットを参考にすると良いでしょう。  
 
+　  
 > ## OhTenkiMoeとは  
 
 [Rainmeter](http://www.rainmeter.net/) 用のお天気スキン。  
