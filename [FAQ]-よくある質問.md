@@ -53,7 +53,7 @@
 <details><summary>プレビュー</summary>
 
 [![OhTenkiMoe Preview](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe_thumb.png)](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe.png)  
-Wallpaper: [mount_fuji_1920x1080](https://www.reddit.com/r/wallpapers/comments/gozs6h/mount_fuji_1920x1080/)  
+Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)  
 
 |プレビュー|名前|機能|更新|
 |:-|:-|:-|:-|
