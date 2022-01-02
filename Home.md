@@ -27,7 +27,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ### 1. お天気アイコン  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.daily.png)
-
+> [スキンの種類](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E7%A8%AE%E9%A1%9E)  
 
 ### 2. お天気ビューアー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/viewer.png)
