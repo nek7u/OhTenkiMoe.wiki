@@ -50,6 +50,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 * [**OhTenkiMoe_2022-01-02.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/download/2022-01-02/OhTenkiMoe_2022-01-02.rmskin) (398 KB, GitHub.com)  
 SHA256 `699145a196ed4936bb1475283d9af1152fb6f208d41af2e24ba69e6bdb4bb1f5`  
 
+　  
 ### 使い方
 💡 スキンを`右クリック`して設定  
 <details><summary>場所を登録する方法</summary>
@@ -70,6 +71,7 @@ SHA256 `699145a196ed4936bb1475283d9af1152fb6f208d41af2e24ba69e6bdb4bb1f5`
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
 </details>
 
+　  
 ### 更新履歴  
 * 2022-01-02  
   * いくつか小さい問題を修正  
@@ -77,7 +79,7 @@ SHA256 `699145a196ed4936bb1475283d9af1152fb6f208d41af2e24ba69e6bdb4bb1f5`
 * 2021-12-15  
   * 初回リリース    
 
-
+　  
 ### クレジット
 * [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
 * [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
