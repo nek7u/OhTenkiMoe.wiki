@@ -27,11 +27,24 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ### 1. お天気アイコン  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.daily.png)
-> [スキンの種類](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E7%A8%AE%E9%A1%9E)  
 
 ### 2. お天気ビューアー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/viewer.png)
 
+<details><summary>スキンの種類</summary>
+
+|プレビュー|名前|機能|更新|
+|:-|:-|:-|:-|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_daily.png)|お天気アイコン **Daily**<br />`Icon.Daily.1\Skin.ini`|**週間天気**<br />（表示数：1～15日）<br />ツールチップに詳細データ|10分毎にデータを取得|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_hourly.png)|お天気アイコン **Hourly**<br />`Icon.Hourly.1\Skin.ini`|**1時間ごとの天気**<br />（表示数：1～15）<br />ツールチップに詳細データ|10分毎にデータを取得|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_now.png)|お天気アイコン **Now**<br />`Icon.Now.1\Skin.ini`|**現在の天気**<br />ツールチップに詳細データ|5分毎にデータを取得|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />💡 ダブルクリックで拡大・縮小|5分毎に画像を取得|
+
+> 💡 お天気アイコン **Hourly** は 2時間おき、3時間おきの表示ができます。（例： **12:00 15:00 18:00**...）  
+> 時間をピックアップして表示しているので、**12:00-15:00** の天気ではなく、**12:00-13:00**, **15:00-16:00**, **18:00-19:00** の天気である点に注意してください。
+</details>
+
+　  
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
 * [**OhTenkiMoe_2022-01-02.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/download/2022-01-02/OhTenkiMoe_2022-01-02.rmskin) (398 KB, GitHub.com)  
