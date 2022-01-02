@@ -4,13 +4,17 @@
 * [スキンの種類](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E7%A8%AE%E9%A1%9E)
 * [場所を登録する方法](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E5%A0%B4%E6%89%80%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
 
+　  
 ## ダウンロード
 [こちら](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)   
+
+　  
 ## インストール
 1. ダウンロードした`OhTenkiMoe_xxxx-xx-xx.rmskin`ファイルをダブルクリック  
 2. スキンインストーラーで<kbd>インストール</kbd>ボタンをクリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/installing01.png)  
 
+　  
 ## スキンのロード
 1. デスクトップ右下の![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/rainmeter24.png)をクリック  
 2. スキンタブのツリーで`OhTenkiMoe` > `Icon.Now.1` > `Skin.ini` を選択し、<kbd>ロード</kbd>をクリック
@@ -18,6 +22,7 @@
 3. お天気アイコン Now(現在の天気)が表示されます  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.now.png)  
 
+　  
 ## スキンの種類
 
 |プレビュー|名前|機能|更新|
@@ -27,7 +32,7 @@
 |![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_now.png)|お天気アイコン **Now**<br />`Icon.Now.1\Skin.ini`|**現在の天気**<br />ツールチップに詳細データ|5分毎にデータを取得|
 |![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />💡 ダブルクリックで拡大・縮小|5分毎に画像を取得|
 
-
+　  
 ## 場所を登録する方法  
 1. [Google Map](https://www.google.com/maps) をWebブラウザで開く  
 2. 地図上で設定したい地点をマウスで右クリックし、`緯度・経度`をクリップボードにコピー  
@@ -43,4 +48,5 @@
 6. お天気アイコンのツールチップから場所を確認  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
 
+　  
 ## スキンのサイズを変更する  
