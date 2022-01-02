@@ -3,6 +3,7 @@
 * [スキンのロード](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E3%83%AD%E3%83%BC%E3%83%89)
 * [スキンの種類](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E7%A8%AE%E9%A1%9E)
 * [場所を登録する方法](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E5%A0%B4%E6%89%80%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95)
+* [スキンのサイズを変更する](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BD%BF%E3%81%84%E6%96%B9#%E3%82%B9%E3%82%AD%E3%83%B3%E3%81%AE%E3%82%B5%E3%82%A4%E3%82%BA%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B)
 
 　  
 ## ダウンロード
