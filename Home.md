@@ -63,6 +63,7 @@ SHA256 `699145a196ed4936bb1475283d9af1152fb6f208d41af2e24ba69e6bdb4bb1f5`
 4. テキストエディタが開かれるので、`GEO_LOCATION8     =`に場所の名前を記入、`GEO_COORDINATE8   =`に先ほどコピーした`緯度・経度`を貼り付け  
 💡 緯度と経度の間にあるカンマ後のスペースを削除する `, `を`,`に  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location03.png)  
+`Rainmeter\Skins\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc`  
 
 5. ファイルを上書き保存  
 7. お天気アイコンを右クリックし、`登録地`からに新しい場所を選択  
