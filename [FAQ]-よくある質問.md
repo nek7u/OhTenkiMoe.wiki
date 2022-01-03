@@ -104,7 +104,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 ## トラブルシューティング
 
 **Q. お天気ビューアーに画像が反映されません**  
-**A.** お天気ビューアーの画像は5分毎にダウンロードしたものをデスクトップに表示しています。選択した画像は次回ダウンロード時に反映されますが、すぐに表示したい場合はスキンの右クリックから`スキンの再読み込み`を選択してください。  
+**A.** お天気ビューアーの画像は5分毎にダウンロードしたものをデスクトップに表示しています。選択した画像は次回ダウンロード時に反映されますが、すぐに表示したい場合はスキンの右クリックから`スキンを再読み込み`を選択してください。  
 <details><summary>参考画像</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_refresh.png)  
