@@ -128,7 +128,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 　  
 **Q. スキンの文字や画像がぼやけるのはなぜですか？**  
-**A.** 基本的に**4K**のディスプレイではRainmeterスキンの文字や画像は**ぼやけて表示**されます。（拡大鏡でズームしているイメージ）これはWindowsの設定によるものです。（対策あり）  
+**A.** 基本的に**4K**のディスプレイではRainmeterスキンの文字や画像は**ぼやけて表示**されます。（拡大鏡でズームインしているイメージ）これはWindowsの設定によるものです。（対策あり）  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_settings_scaling.png)  
 > 💡 デスクトップを右クリック > **ディスプレイの設定** `100%` となっていない環境では**ぼやけて表示**される  
 
@@ -145,7 +145,8 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 <details><summary>⚙️ 高 DPI用設定を有効にするには:bangbang:</summary>
 
 　  
-> 💡 4Kディスプレイなど高 DPI ディスプレイ環境では、Windows OSのスケーリング（拡大縮小）設定を検知しない(DPI Unaware)アプリケーション（Rainmeterなど）はもれなくWindowsによって拡大描写（拡大鏡でズームインする、JPGやPNGなどの画像ファイルを拡大する イメージ）されます。ここでは「`Rainmeter`を拡大描写しない」と設定するのが以降の説明になります。
+> 💡 4Kディスプレイなど高 DPI ディスプレイ環境では、Windows OSのスケーリング（拡大縮小）設定を検知しない(DPI Unaware)アプリケーション（Rainmeterなど）はもれなくWindowsによって拡大描写されます。（拡大鏡でズームインする、JPGやPNGなどの画像ファイルを拡大する イメージ）  
+> ここでは「`Rainmeter`を拡大描写しない」と設定するのが以降の説明になります。
 
 
 1. Rainmeterのショートカット または `Rainmeter.exe` を右クリックし、`プロパティ`を左クリック  
