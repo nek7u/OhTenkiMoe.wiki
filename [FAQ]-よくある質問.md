@@ -145,6 +145,9 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 <details><summary>⚙️ 高 DPI用設定を有効にするには（4Kディスプレイ向け）:bangbang:</summary>
 
 　  
+> 💡 4Kディスプレイなど高 DPI ディスプレイ環境では、RainmeterなどのWindows OSのスケーリング（拡大縮小）設定を検知しない(DPI Unaware)アプリケーションはもれなくWindowsによって拡大描写されます。ここでは「`Rainmeter`を拡大描写しない」と設定するのが以降の説明になります。
+
+
 1. Rainmeterのショートカット または `Rainmeter.exe` を右クリックし、`プロパティ`を左クリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_rm_hidpi_scaling0.png)  
 2. `互換性`タブの`高 DPI 設定の変更`をクリック  
