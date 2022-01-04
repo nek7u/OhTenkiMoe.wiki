@@ -124,5 +124,5 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 　  
 **Q. スキンの文字や画像がぼやけるのはなぜですか？**  
-**A.** 基本的に**2K**や**4K**のディスプレイではRainmeterスキンの文字や画像は**ぼやけて表示**されます。（拡大鏡でズームしているイメージ）これは  
+**A.** 基本的に**2K**や**4K**のディスプレイではRainmeterスキンの文字や画像は**ぼやけて表示**されます。（拡大鏡でズームしているイメージ）これはWindowsの設定によるものです。  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win_scaling_settings.png)  
