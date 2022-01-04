@@ -35,7 +35,7 @@
 
 　  
 **Q. スキンとは何ですか？**  
-**A.** スマートフォンのホーム画面に設置するウィジェットの様なもの。Rainmeterではこれらを`スキン`と呼びます。時計、アプリケーションランチャー、システムモニターなどのスキンがあります。プログラミングの知識がなくても、テキストエディタで手軽に製作できます。
+**A.** スマートフォンのホーム画面に設置するウィジェットの様なもの。Rainmeterではこれらを`スキン`と呼びます。時計、アプリケーションランチャー、システムモニターなどのスキンがあります。プログラミングの知識がなくても、テキスト エディターで手軽に製作できます。
 
 　  
 **Q. Rainmeterのスキンをインストールすると、パソコンに負荷がかかりませんか？**  
@@ -113,6 +113,11 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_refresh.png)  
 </details>
+
+　  
+**Q. `スキンを編集` `登録地の編集` `ブックマークの編集` をクリックしてもテキスト エディター が起動しない**  
+**A.** デスクトップ右下の![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/rainmeter24.png)アイコンをクリックし、Rainmeterの管理 ウィンドウで`設定`タブを選択してください。次に `...`ボタンからテキスト エディターを指定してください。 例）`C:\Windows\System32\notepad.exe`  
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/text_editor_settings.png)  
 
 　  
 **Q. スキンの文字や画像がぼやけるのはなぜですか？**  
