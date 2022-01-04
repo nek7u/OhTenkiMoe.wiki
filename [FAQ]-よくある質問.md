@@ -136,12 +136,13 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 > **高 DPI（High DPI）ディスプレイとスキンのスケーリング（拡大縮小）**  
 
-||初期設定|高 DPI用設定|
+|高 DPI用設定|無効（初期設定）|有効|
 |:-:|:-:|:-:|
 |スケーリング**可能**スキン|ぼやける|**きれいに表示**|
 |スケーリング**不可**スキン|ぼやける|**小さく表示**|
 
-<details><summary>⚙️ 高 DPI用設定（4Kディスプレイ向け）:bangbang:</summary>
+
+<details><summary>⚙️ 高 DPI用設定を有効にするには（4Kディスプレイ向け）:bangbang:</summary>
 
 　  
 1. Rainmeterのショートカット または `Rainmeter.exe` を右クリックし、`プロパティ`を左クリック  
