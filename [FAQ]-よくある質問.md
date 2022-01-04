@@ -142,7 +142,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 |スケーリング**不可**スキン|ぼやける|**小さく表示**|
 
 
-<details><summary>⚙️ 高 DPI用設定を有効にするには（4Kディスプレイ向け）:bangbang:</summary>
+<details><summary>⚙️ 高 DPI用設定を有効にするには:bangbang:</summary>
 
 　  
 > 💡 4Kディスプレイなど高 DPI ディスプレイ環境では、RainmeterなどのWindows OSのスケーリング（拡大縮小）設定を検知しない(DPI Unaware)アプリケーションはもれなくWindowsによって拡大描写されます。ここでは「`Rainmeter`を拡大描写しない」と設定するのが以降の説明になります。
