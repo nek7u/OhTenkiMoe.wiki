@@ -117,7 +117,11 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 　  
 **Q. `登録地の編集` `ブックマークの編集` をクリックしてもテキスト エディター が起動しない**  
 **A.** デスクトップ右下の![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/rainmeter24.png)アイコンをクリックし、Rainmeterの管理 ウィンドウで`設定`タブを選択してください。次に `...`ボタンからテキスト エディターを指定してください。 例）`C:\Windows\System32\notepad.exe`  
+<details><summary>参考画像</summary>
+
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/text_editor_settings.png)  
+</details>
+
 > 💡 スキンの右クリック > `スキン フォルダーを開く` から直接ファイルを開くこともできます。  
 > **登録地, ブックマーク, フォント, 曜日のテキスト色, 気温のテキスト色の設定ファイル**  
 > `Rainmeter\Skins\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc`  
