@@ -120,7 +120,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/text_editor_settings.png)  
 > 💡 スキンの右クリック > `スキン フォルダーを開く` から直接ファイルを開くこともできます。  
 > **登録地, ブックマーク, フォント, 曜日のテキスト色, 気温のテキスト色の設定ファイル**  
-> `Rainmeter\Skins\OhTenkiMoe.dev\@Resources\Languages\Preferences.ja-JP.inc`  
+> `Rainmeter\Skins\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc`  
 
 　  
 **Q. スキンの文字や画像がぼやけるのはなぜですか？**  
