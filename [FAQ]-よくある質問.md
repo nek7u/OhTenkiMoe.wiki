@@ -145,7 +145,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 2. `互換性`タブの`高 DPI 設定の変更`をクリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_rm_hidpi_scaling1.png)  
 3. `高い DPI スケールの動作を上書きします。`にチェックを入れ、`アプリケーション`になっているのを確認し`OK`ボタンをクリックします
-![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_rm_hidpi_scaling2.png)
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_rm_hidpi_scaling2.png)  
 4. Rainmeterを再起動してください。 
 5. OhTenkiMoeスキンを右クリックし、`スキンのサイズ`からサイズを設定して下さい。  
 </details>
