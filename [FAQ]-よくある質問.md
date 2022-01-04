@@ -127,26 +127,8 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 **A.** 基本的に**2K**や**4K**のディスプレイではRainmeterスキンの文字や画像は**ぼやけて表示**されます。（拡大鏡でズームしているイメージ）これはWindowsの設定によるものです。  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_settings_scaling.png)  
 > 💡 デスクトップを右クリック > **ディスプレイの設定** `100%` となっていない環境では**ぼやけて表示**される  
-
+> **OhTenkiMoeスキン**は**スケーリング可能**（拡大縮小可能）です。**2K・4K**などの高 DPI ディスプレイをご利用の方は以下を参考にしてください。  
 　  
-<!--
-> **スケーリング（拡大縮小）非対応スキン** （古いスキンの多くが非対応）    
-
-||～1920ｘ1080|2K・4K|
-|:-:|:-:|:-:|
-|初期設定|きれいに表示|ぼやける|
-|対策|必要なし|スキンが小さく表示|
-
-
-> **スケーリング（拡大縮小）対応スキン** （OhTenkiMoeなど一部スキン）  
-
-||～1920ｘ1080|2K・4K|
-|:-:|:-:|:-:|
-|初期設定|きれいに表示|ぼやける|
-|対策|必要なし|きれいに表示|
-
--->
-
 > **高 DPI（High DPI）ディスプレイとスキンのスケーリング（拡大縮小）**  
 
 ||初期設定|高 DPI用設定|
@@ -154,7 +136,15 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 |スケーリング**可能**スキン|ぼやける|**きれいに表示**|
 |スケーリング**不可**スキン|ぼやける|**小さく表示**|
 
-<details><summary>高 DPI用設定（2K・4Kディスプレイ向け）</summary>
+<details><summary>⚙️ 高 DPI用設定（2K・4Kディスプレイ向け）:bangbang:</summary>
 
-
+　  
+1. Rainmeterのショートカット または `Rainmeter.exe` を右クリックし、`プロパティ`を左クリック  
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_rm_hidpi_scaling0.png)  
+2. `互換性`タブの`高 DPI 設定の変更`をクリック  
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_rm_hidpi_scaling1.png)  
+3. `高い DPI スケールの動作を上書きします。`にチェックを入れ、`アプリケーション`になっているのを確認し`OK`ボタンをクリックします
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_rm_hidpi_scaling2.png)
+4. Rainmeterを再起動してください。 
+5. OhTenkiMoeスキンを右クリックし、`スキンのサイズ`からサイズを設定して下さい。  
 </details>
