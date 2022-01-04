@@ -124,7 +124,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 　  
 **Q. スキンの文字や画像がぼやけるのはなぜですか？**  
-**A.** 基本的に**2K**や**4K**のディスプレイではRainmeterスキンの文字や画像は**ぼやけて表示**されます。（拡大鏡でズームしているイメージ）これはWindowsの設定によるものです。（対策あり）  
+**A.** 基本的に**4K**のディスプレイではRainmeterスキンの文字や画像は**ぼやけて表示**されます。（拡大鏡でズームしているイメージ）これはWindowsの設定によるものです。（対策あり）  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_settings_scaling.png)  
 > 💡 デスクトップを右クリック > **ディスプレイの設定** `100%` となっていない環境では**ぼやけて表示**される  
 
@@ -137,7 +137,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 |スケーリング**可能**スキン|ぼやける|**きれいに表示**|
 |スケーリング**不可**スキン|ぼやける|**小さく表示**|
 
-<details><summary>⚙️ 高 DPI用設定（2K・4Kディスプレイ向け）:bangbang:</summary>
+<details><summary>⚙️ 高 DPI用設定（4Kディスプレイ向け）:bangbang:</summary>
 
 　  
 1. Rainmeterのショートカット または `Rainmeter.exe` を右クリックし、`プロパティ`を左クリック  
@@ -150,5 +150,5 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 5. OhTenkiMoeスキンを右クリックし、`スキンのサイズ`からサイズを設定して下さい。  
 </details>
 
-> **＜まとめ＞** 高 DPI ディスプレイ（2K・4K）を使っている環境向け  
+> **＜まとめ＞** 高 DPI ディスプレイ（4K）を使っている環境向け  
 > スケーリング可能スキンを多く使っている場合は`高 DPI用設定`を**有効**に、少ない場合は**初期設定**のまま使うのがお勧め  
