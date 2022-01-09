@@ -83,7 +83,7 @@ SHA256 `699145a196ed4936bb1475283d9af1152fb6f208d41af2e24ba69e6bdb4bb1f5`
 　  
 ### クレジット
 * [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
-* [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
+* [ConfigActive](https://forum.rainmeter.net/viewtopic.php?t=28720), [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
 * [Weather Icons](https://erikflowers.github.io/weather-icons/)  
 * [Material Icons](https://fonts.google.com/icons) by [Google](https://github.com/google/material-design-icons)  
 * [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams  
