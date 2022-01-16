@@ -105,6 +105,9 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 </details>
 
 　  
+**Q. OhTenkiMoeスキンについて質問や要望があります**  
+**A.** 質問や要望や不具合報告などは[こちら(Issues)](https://github.com/nek7u/OhTenkiMoe/issues)の`New issue`ボタンからお願いします。(GitHubのアカウントが必要です)  
+　  
 ## トラブルシューティング
 
 **Q. お天気ビューアーに画像が反映されません**  
