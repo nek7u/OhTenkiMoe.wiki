@@ -150,8 +150,8 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 　  
 > 💡 アプリケーションのスケーリング（拡大縮小）をWindows OSに任せるか、アプリケーション自体が行うかの設定
 
-> 💡 4Kディスプレイなど高 DPI ディスプレイ環境では、Windows OSのスケーリング（拡大縮小）設定を検知しない(DPI Unaware)アプリケーション（Rainmeterなど）はもれなくWindowsによって拡大描写されます。（拡大鏡でズームインする、JPGやPNGなどの画像ファイルを大きくするのに似ている）  
-> ここでは「Windowsによる拡大描写を`Rainmeter`には適用しない」と設定するのが以降の説明になります。
+4Kディスプレイなど高 DPI ディスプレイ環境では、Windows OSのスケーリング（拡大縮小）設定を検知しない(DPI Unaware)アプリケーション（Rainmeterなど）はもれなくWindowsによって拡大描写されます。（拡大鏡でズームインする、JPGやPNGなどの画像ファイルを大きくするのに似ている）  
+ここでは「Windowsによる拡大描写を`Rainmeter`には適用しない」と設定するのが以降の説明になります。
 
 
 1. Rainmeterのショートカット または `Rainmeter.exe` を右クリックし、`プロパティ`を左クリック  
