@@ -48,7 +48,7 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 
 　  
 ## OhTenkiMoeについて
-　  
+<!-- What is a OhTenkiMoe? -->
 **Q. OhTenkiMoeとは何ですか？**  
 **A.** `週間天気` `雨雲レーダー`や`天気図`などをデスクトップに表示するためのRainmeter用スキンです  
 <details><summary>プレビュー</summary>
