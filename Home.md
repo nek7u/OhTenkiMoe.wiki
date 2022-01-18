@@ -14,14 +14,14 @@ A [Rainmeter](https://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.
 
 　  
 > ## Rainmeterとは  
-
+<!-- What is a Rainmeter? -->
 Microsoft Windows で動作するデスクトップ カスタマイズツールです。  
 時計やリソースモニターなどデスクトップに常時表示することができます。  
 初めての方はこちら [reddit.com/r/Rainmeter/](https://www.reddit.com/r/Rainmeter/) にあるデスクトップのスクリーンショットを参考にすると良いでしょう。  
 
 　  
 > ## OhTenkiMoeとは  
-
+<!-- What is a OhTenkiMoe? -->
 [Rainmeter](https://www.rainmeter.net/) 用のお天気スキン。  
 デスクトップに週間天気や雨雲レーダーなどを表示します。
 
