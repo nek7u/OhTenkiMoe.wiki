@@ -67,8 +67,11 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 > 時間をピックアップして表示しているので、**12:00-15:00** の天気ではなく、**12:00-13:00**, **15:00-16:00**, **18:00-19:00** の天気である点に注意してください。
 </details>
 
-　 
+　  
+**Q. OhTenkiMoeはどこでダウンロードできますか？**  
+**A.** [こちら](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)   
 
+　  
 **Q. 天気はどこのデータを利用していますか？**  
 **A.**  お天気アイコン（週間天気・1時間ごとの天気・現在の天気）は [Weather.com](https://weather.com/weather/today/), お天気ビューアー（天気図・雨雲レーダーなど）は [tenki.jp](https://tenki.jp/), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/kishou-saigai/)  
 
@@ -87,10 +90,6 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_nhk.png)
 </details>
-
-　  
-**Q. OhTenkiMoeはどこでダウンロードできますか？**  
-**A.** [こちら](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)    
 
 　  
 **Q. 地域や地点はどうやって設定しますか？**  
