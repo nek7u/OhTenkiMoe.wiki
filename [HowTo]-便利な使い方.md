@@ -18,9 +18,9 @@
 1. お天気アイコンを右クリックし、`ブックマーク`を左クリック、`ブックマークの編集`を左クリックします  
 2. テキストエディタを下にスクロールし、フォント設定箇所を確認します  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list05.png)  
-3. 記入例としてLC_FONT_NAME1に`-`（区切り線）、LC_FONT_NAME2に`SF Pro Rounded`としました  
+3. 記入例としてLC_FONT_NAME1に`-`（区切り線）、LC_FONT_NAME2に`SF Pro Rounded`とします  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list06.png)  
-4. コンテキスト メニューのフォント名に`SF Pro Rounded`が追加されています  
+4. コンテキスト メニューのフォント名に`SF Pro Rounded`が追加されました  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list07.png)  
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list08.png)  
