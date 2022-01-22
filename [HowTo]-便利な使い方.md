@@ -8,7 +8,7 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list01.png)  
 2. `フォント名`を左クリックし、フォントを選択します  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list02.png)  
-3. **日付**のフォントを変更する場合は**和文フォント**から、それ以外の時刻や気温や降水確率は和文・欧文どちらも対応してます  
+3. **日付**のフォントを変更する場合は**和文フォント**から、時刻や気温や降水確率は和文・欧文どちらも対応してます  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list03.png)  
 
 　  
