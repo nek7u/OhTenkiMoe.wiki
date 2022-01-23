@@ -77,7 +77,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 　  
 **Q. お天気ビューアーには何が表示できますか？**  
-**A.** 天気図・雨雲レーダー・天気予報など、お天気ビューアーの右クリックから選択できます。  
+**A.** 天気図・雨雲レーダー・天気予報など、お天気ビューアーの右クリックから選択できます  
 <details><summary>tenki.jp</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_jwa.png)
@@ -89,6 +89,30 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 <details><summary>NHK</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_nhk.png)
+</details>
+
+　  
+**Q. お天気アイコンのツールチップに表示されるデータ(weather.com)の単位などについて教えてください**  
+**A.** 以下を参考にしてください  
+|データ|単位|Units of Measure|
+|:-:|:-:|:-:|
+|気温|°C|°C (Degrees Celsius)|
+|風速|m/s|m/s (Meters per second)|
+|降水量|mm|mm (Millimeters)|
+|降雪量|cm|cm (Centimeters)|
+|気圧|mbar*|mbar (Millibars)|
+|視程|km|km (Kilometers)|
+
+*: お天気アイコンでは`hPa（ヘクトパスカル）`として表示しています（1mbar＝1hPa）  
+
+|時間区分|お天気アイコン|
+|:-:|:-:|
+|日中|07:00-19:00|
+|夜|19:00-07:00|
+
+<details><summary>気象庁 １日の時間細分図</summary>
+
+
 </details>
 
 　  
