@@ -107,12 +107,13 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 |時間区分|お天気アイコン|
 |:-:|:-:|
-|日中|07:00-19:00|
-|夜|19:00-07:00|
+|日中 (day)|07:00-19:00|
+|夜 (night)|19:00-07:00|
 
-<details><summary>気象庁 １日の時間細分図</summary>
+<details><summary>参考）気象庁 １日の時間細分図</summary>
 
-
+　  
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/jma_time_seg.png)
 </details>
 
 　  
