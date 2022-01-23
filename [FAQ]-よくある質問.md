@@ -105,7 +105,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 *: お天気アイコンでは`hPa（ヘクトパスカル）`として表示しています（1mbar＝1hPa）  
 
-|時間区分|お天気アイコン|
+|区分|時間|
 |:-:|:-:|
 |日中 (day)|07:00-19:00|
 |夜 (night)|19:00-07:00|
