@@ -110,7 +110,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 |日中 (day)|07:00-19:00|
 |夜 (night)|19:00-07:00|
 
-<details><summary>参考）気象庁 時間帯別の表現</summary>
+<details><summary>参考）気象庁 時間帯別の表現・呼び方</summary>
 
 　  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/jma_time_seg.png)
