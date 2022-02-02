@@ -53,8 +53,14 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 **A.** `週間天気` `雨雲レーダー`や`天気図`などをデスクトップに表示するためのRainmeter用スキンです  
 <details><summary>プレビュー</summary>
 
+　  
 [![OhTenkiMoe Preview](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe_thumb.png)](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe.png)  
-Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)  
+<details><summary>Wallpaper</summary>
+
+　  
+[Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)  
+[![Mount Fuji](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/mt.fuji.480x270.jpg)](https://unsplash.com/photos/u27Rrbs9Dwc)
+</details> 
 
 |プレビュー|名前|機能|更新|
 |:-|:-|:-|:-|
