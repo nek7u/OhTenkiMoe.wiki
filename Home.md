@@ -93,7 +93,7 @@ SHA256 `b29fe7b6021b31dffce5ce4fd4adf1357b4b3bcff920e3aa349950e0ad6cddf2`
 * [Plugin Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)  
 * [Weather Icons](https://erikflowers.github.io/weather-icons/)  
 * [Material Icons](https://fonts.google.com/icons) by [Google](https://github.com/google/material-design-icons)  
-* [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams  
+* [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams (typeface designer)  
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
 * Weather data by [weather.com](https://weather.com/)
 * Weather images by [tenki.jp](https://tenki.jp), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/)  
