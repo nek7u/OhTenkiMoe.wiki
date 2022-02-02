@@ -31,7 +31,7 @@
 |![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_daily.png)|お天気アイコン **Daily**<br />`Icon.Daily.1\Skin.ini`|**週間天気**<br />（表示数：1～15日）<br />ツールチップに詳細データ|20分毎にデータを取得|
 |![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_hourly.png)|お天気アイコン **Hourly**<br />`Icon.Hourly.1\Skin.ini`|**1時間ごとの天気**<br />（表示数：1～15）<br />ツールチップに詳細データ|15分毎にデータを取得|
 |![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_now.png)|お天気アイコン **Now**<br />`Icon.Now.1\Skin.ini`|**現在の天気**<br />ツールチップに詳細データ|5分毎にデータを取得|
-|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />💡 ダブルクリックで拡大・縮小|5分毎（初期設定）に画像を取得|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />💡 マウスホイールで画像切り替え<br />💡 ダブルクリックで拡大・縮小|5分毎（初期設定）に画像を取得|
 
 > 💡 お天気アイコン **Hourly** は 2時間おき、3時間おきの表示ができます。（例： **12:00 15:00 18:00**...）  
 > 時間をピックアップして表示しているので、**12:00-15:00** の天気ではなく、**12:00-13:00**, **15:00-16:00**, **18:00-19:00** の天気である点に注意してください。
