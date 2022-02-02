@@ -12,7 +12,7 @@
 [Rainmeter](https://www.rainmeter.net/)をインストールしていない場合は、事前にダウンロード・インストールを済ませてください。  
 　  
 ## インストール
-1. ダウンロードした`OhTenkiMoe_xxxx-xx-xx.rmskin`ファイルをダブルクリック  
+1. ダウンロードした`OhTenkiMoe.rmskin`ファイルをダブルクリック  
 2. スキンインストーラーで<kbd>インストール</kbd>ボタンをクリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/installing01.png)  
 
