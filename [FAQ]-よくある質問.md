@@ -69,7 +69,7 @@ Wallpaper: [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
 
 　  
 **Q. OhTenkiMoeはどこでダウンロードできますか？**  
-**A.** [こちら](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)   
+**A.** [OhTenkiMoe.rmskin](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)   
 
 　  
 **Q. 天気はどこのデータを利用していますか？**  
