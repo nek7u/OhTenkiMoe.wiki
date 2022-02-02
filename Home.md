@@ -3,7 +3,9 @@
 [![](https://github.com/nek7u/OhTenkiMoe/blob/main/w/images/home/preview_ohtenkimoe_thumb.png)](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe.png)  
 <details><summary>wallpaper</summary>
 
-[Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)
+　  
+[Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)  
+[![Mount Fuji](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/mt.fuji.480x270.jpg)](https://unsplash.com/photos/u27Rrbs9Dwc)
 </details>
 
 　  
