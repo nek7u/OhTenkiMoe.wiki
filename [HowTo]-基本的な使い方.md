@@ -7,7 +7,7 @@
 
 　  
 ## ダウンロード
-[こちら](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/wiki#%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89)   
+[こちら](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)   
 [Rainmeter](https://www.rainmeter.net/)をインストールしていない場合は、事前にダウンロード・インストールを済ませてください。  
 　  
 ## インストール
