@@ -1,7 +1,7 @@
 [![Windows](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/master/w/images/misc/badge-windows10-11.svg)](#) [![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/badge-rainmeter44gt.svg)](https://www.rainmeter.net/) [![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/badge-scalableskin.svg)](#) 
 
 [![](https://github.com/nek7u/OhTenkiMoe/blob/main/w/images/home/preview_ohtenkimoe_thumb.png)](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe.png)  
-<details><summary>wallpaper</summary>
+<details><summary>Wallpaper</summary>
 
 　  
 [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)  
