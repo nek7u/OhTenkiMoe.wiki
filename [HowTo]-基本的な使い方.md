@@ -55,8 +55,9 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
 
 　  
-## お天気アイコンのサイズを変更する  
+## スキンのサイズを変更する  
 
+### お天気アイコン  
 * スキンにマウスカーソルを合わせ、**マウスホイールを回転**させる
 * スキンを右クリックし、`スキンのサイズ`を左クリックでメニューから大きさを選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/skin_size_contextmenu.png)  
