@@ -89,7 +89,7 @@ SHA256 `b29fe7b6021b31dffce5ce4fd4adf1357b4b3bcff920e3aa349950e0ad6cddf2`
 　  
 ### クレジット
 * [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
-* [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
+* [Plugin ConfigActive](https://forum.rainmeter.net/viewtopic.php?p=149824), [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
 * [Plugin Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)  
 * [Weather Icons](https://erikflowers.github.io/weather-icons/)  
 * [Material Icons](https://fonts.google.com/icons) by [Google](https://github.com/google/material-design-icons)  
