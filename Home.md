@@ -49,8 +49,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 　  
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
-* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (493 KB, GitHub.com)  
-SHA256 `b29fe7b6021b31dffce5ce4fd4adf1357b4b3bcff920e3aa349950e0ad6cddf2`  
+* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (608 KB, GitHub.com)  
+SHA256 `51bd3a42c04d4adb58161eea5b2d9192b2d37599d5e14f217a3bce715c11b1f8`  
 
 　  
 ### 使い方
@@ -80,6 +80,9 @@ SHA256 `b29fe7b6021b31dffce5ce4fd4adf1357b4b3bcff920e3aa349950e0ad6cddf2`
 
 　  
 ### 更新履歴  
+* 2022-02-05
+  * お天気アイコン: コンテキストメニューを変更
+  * お天気ビューアー: いくつか小さい問題を修正
 * 2022-02-02
   * お天気アイコン: データ更新間隔を変更（Daily 5分から20分、Hourly 5分から15分）  
   * お天気アイコン: 風速・風向を表示可能に  
