@@ -55,7 +55,7 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
 
 > 💡 `お天気アイコン Daily` `お天気アイコン Hourly` `お天気アイコン Now` は別のスキンなので  
-> それぞれ**登録地**を設定する必要があります。
+> それぞれ**登録地**を選択する必要があります。
 
 　  
 ## スキンのサイズを変更する  
