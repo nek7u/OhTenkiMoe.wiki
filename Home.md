@@ -74,7 +74,7 @@ SHA256 `51bd3a42c04d4adb58161eea5b2d9192b2d37599d5e14f217a3bce715c11b1f8`
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
 
 > 💡 `お天気アイコン Daily` `お天気アイコン Hourly` `お天気アイコン Now` は別のスキンなので  
-> それぞれ**登録地**を選択選択してください。  
+> それぞれ**登録地**を選択してください。  
 
 
 </details>
