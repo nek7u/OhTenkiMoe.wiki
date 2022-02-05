@@ -62,6 +62,6 @@
 
 **お天気アイコン**  
 * スキンにマウスカーソルを合わせ、**マウスホイールを回転**させる
-* スキンを右クリックし、`スキンのサイズ`を左クリックでメニューから大きさを選択  
-![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/skin_size_contextmenu.png)  
+* スキンを右クリックし、`設定`を左クリック、 `スキンのサイズ`を左クリックでメニューから大きさを選択  
+<!-- ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/skin_size_contextmenu.png)  -->
 
