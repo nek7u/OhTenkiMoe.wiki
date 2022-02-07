@@ -9,7 +9,7 @@
 </details>
 
 　  
-# OhTenkiMoe - お天気
+# OhTenkiMoe - お天気スキン
 
 A [Rainmeter](https://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in **JAPAN**.  
 [Rainmeter](https://www.rainmeter.net/) is a desktop customization tool for Microsoft Windows.  
