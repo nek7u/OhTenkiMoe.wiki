@@ -40,7 +40,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 |![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_daily.png)|お天気アイコン **Daily**<br />`Icon.Daily.1\Skin.ini`|**週間天気**<br />（表示数：1～15日）<br />ツールチップに詳細データ|20分毎にデータを取得|
 |![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_hourly.png)|お天気アイコン **Hourly**<br />`Icon.Hourly.1\Skin.ini`|**1時間ごとの天気**<br />（表示数：1～15）<br />ツールチップに詳細データ|15分毎にデータを取得|
 |![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_icon_now.png)|お天気アイコン **Now**<br />`Icon.Now.1\Skin.ini`|**現在の天気**<br />ツールチップに詳細データ|5分毎にデータを取得|
-|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />💡 マウスホイールで画像切り替え<br />💡 ダブルクリックで拡大・縮小|5分毎（初期設定）に画像を取得|
+|![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/small_viewer.png)|お天気ビューアー<br />`Viewer.1\Skin.ini`|**天気図や雨雲レーダー**など<br />スライドショー<br />💡 マウスホイールで画像切り替え<br />💡 ダブルクリックで拡大・縮小|15分毎（初期設定）に画像を取得|
 
 > 💡 お天気アイコン **Hourly** は 2時間おき、3時間おきの表示ができます。（例： **12:00 15:00 18:00**...）  
 > 時間をピックアップして表示しているので、**12:00-15:00** の天気ではなく、**12:00-13:00**, **15:00-16:00**, **18:00-19:00** の天気である点に注意してください。
@@ -49,8 +49,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 　  
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
-* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (608 KB, GitHub.com)  
-SHA256 `51bd3a42c04d4adb58161eea5b2d9192b2d37599d5e14f217a3bce715c11b1f8`  
+* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (621 KB, GitHub.com)  
+SHA256 `5567e19f39ca974feb3ef9357a30079a9fd1072c534801d654b91fbd19e34a9e`  
 
 　  
 ### 使い方
@@ -81,6 +81,10 @@ SHA256 `51bd3a42c04d4adb58161eea5b2d9192b2d37599d5e14f217a3bce715c11b1f8`
 
 　  
 ### 更新履歴  
+* 2022-02-09
+  * お天気ビューアー: データ取得間隔を15分（初期設定）に変更
+  * お天気ビューアー: tenki.jpの花粉情報を試験的に導入
+  * お天気ビューアー: 気象庁の画像をいくつか試験的に導入
 * 2022-02-05
   * お天気アイコン: コンテキストメニューを変更
   * お天気ビューアー: いくつか小さい問題を修正
