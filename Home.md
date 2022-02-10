@@ -55,7 +55,7 @@ SHA256 `5567e19f39ca974feb3ef9357a30079a9fd1072c534801d654b91fbd19e34a9e`
 　  
 ### 使い方
 💡 スキンを`右クリック`して設定  
-<details><summary>場所を登録する方法</summary>
+<details><summary>🌏 場所を登録する方法</summary>
 
 1. [Google Map](https://www.google.com/maps) をWebブラウザで開く  
 2. 地図上で設定したい地点をマウスで右クリックし、`緯度・経度`をクリップボードにコピー  
