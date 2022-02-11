@@ -73,7 +73,7 @@ SHA256 `5567e19f39ca974feb3ef9357a30079a9fd1072c534801d654b91fbd19e34a9e`
 6. お天気アイコンのツールチップから場所を確認  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
 
-> 💡 `お天気アイコン Daily` `お天気アイコン Hourly` `お天気アイコン Now` は別のスキンなので  
+> 💡 `お天気アイコン Daily` `お天気アイコン Hourly` `お天気アイコン Now`   
 > それぞれ**登録地**を選択してください。  
 
 
