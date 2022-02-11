@@ -54,7 +54,7 @@
 7. お天気アイコンのツールチップから場所を確認  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/location05.png)  
 
-> 💡 `お天気アイコン Daily` `お天気アイコン Hourly` `お天気アイコン Now` は別のスキンなので  
+> 💡 `お天気アイコン Daily` `お天気アイコン Hourly` `お天気アイコン Now`   
 > それぞれ**登録地**を選択してください。  
 
 　  
