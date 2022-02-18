@@ -49,8 +49,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 　  
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
-* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (621 KB, GitHub.com)  
-SHA256 `5567e19f39ca974feb3ef9357a30079a9fd1072c534801d654b91fbd19e34a9e`  
+* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (633 KB, GitHub.com)  
+SHA256 `d4ec55588e1d61873bf67364a3c4c27ed4999319f112c70c5f1b642da2b8d9ee`  
 
 　  
 ### 使い方
@@ -81,15 +81,17 @@ SHA256 `5567e19f39ca974feb3ef9357a30079a9fd1072c534801d654b91fbd19e34a9e`
 
 　  
 ### 更新履歴  
+* 2022-02-19
+  * お天気ビューアー: スキンを更新
 * 2022-02-09
   * お天気ビューアー: データ取得間隔を15分（初期設定）に変更
   * お天気ビューアー: tenki.jpの花粉情報を試験的に導入
   * お天気ビューアー: 気象庁の画像をいくつか試験的に導入
+<details><summary>...</summary>
+
 * 2022-02-05
   * お天気アイコン: コンテキストメニューを変更
   * お天気ビューアー: いくつか小さい問題を修正
-<details><summary>...</summary>
-
 * 2022-02-02
   * お天気アイコン: データ取得間隔を変更（Daily 5分から20分、Hourly 5分から15分）  
   * お天気アイコン: 風速・風向を表示可能に  
