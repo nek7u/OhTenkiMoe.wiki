@@ -113,4 +113,4 @@ SHA256 `d4ec55588e1d61873bf67364a3c4c27ed4999319f112c70c5f1b642da2b8d9ee`
 * [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams (typeface designer)  
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
 * Weather data by [weather.com](https://weather.com/)
-* Weather images by [tenki.jp](https://tenki.jp), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/)  
+* Weather images by [tenki.jp](https://tenki.jp), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/), [気象庁](https://www.jma.go.jp/)  
