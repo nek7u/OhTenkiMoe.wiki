@@ -49,7 +49,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 　  
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
-* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (633 KB, GitHub.com)  
+* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (654 KB, GitHub.com)  
 SHA256 `1d846f508b179ab9014f71cbd78474ca06efdab15b10706563540f588056751d`  
 
 　  
