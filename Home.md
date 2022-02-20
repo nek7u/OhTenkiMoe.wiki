@@ -50,7 +50,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
 * [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (633 KB, GitHub.com)  
-SHA256 `d4ec55588e1d61873bf67364a3c4c27ed4999319f112c70c5f1b642da2b8d9ee`  
+SHA256 `1d846f508b179ab9014f71cbd78474ca06efdab15b10706563540f588056751d`  
 
 　  
 ### 使い方
@@ -81,14 +81,17 @@ SHA256 `d4ec55588e1d61873bf67364a3c4c27ed4999319f112c70c5f1b642da2b8d9ee`
 
 　  
 ### 更新履歴  
+* 2022-02-20
+  * お天気ビューアー: ウェザーニュース > 天気予報 > 近畿地方 を修正
+  * お天気ビューアー: ウェザーニュース > 10日間天気 を追加 
 * 2022-02-19
   * お天気ビューアー: スキンを更新
+<details><summary>...</summary>
+
 * 2022-02-09
   * お天気ビューアー: データ取得間隔を15分（初期設定）に変更
   * お天気ビューアー: tenki.jpの花粉情報を試験的に導入
   * お天気ビューアー: 気象庁の画像をいくつか試験的に導入
-<details><summary>...</summary>
-
 * 2022-02-05
   * お天気アイコン: コンテキストメニューを変更
   * お天気ビューアー: いくつか小さい問題を修正
