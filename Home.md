@@ -19,7 +19,7 @@ A [Rainmeter](https://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.
 <!-- What is a Rainmeter? -->
 Microsoft Windows で動作するデスクトップ カスタマイズツールです。  
 時計やリソースモニターなどデスクトップに常時表示することができます。  
-初めての方はこちら [reddit.com/r/Rainmeter/](https://www.reddit.com/r/Rainmeter/) にあるデスクトップのスクリーンショットが参考になるかもしれません。  
+初めての方は [reddit.com/r/Rainmeter/](https://www.reddit.com/r/Rainmeter/) にあるデスクトップのスクリーンショットが参考になるかもしれません。  
 
 　  
 > ## OhTenkiMoeとは  
