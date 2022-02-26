@@ -49,8 +49,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 　  
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
-* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (654 KB, GitHub.com)  
-SHA256 `1d846f508b179ab9014f71cbd78474ca06efdab15b10706563540f588056751d`  
+* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (674 KB, GitHub.com)  
+SHA256 `c1a651b5eedf0223eb93efcecad52cdfffe971a7385a49bc99ebfdc4395ebf4c`  
 
 　  
 ### 使い方
@@ -81,13 +81,16 @@ SHA256 `1d846f508b179ab9014f71cbd78474ca06efdab15b10706563540f588056751d`
 
 　  
 ### 更新履歴  
+* 2022-02-26
+  * お天気アイコン: 調整
+  * お天気ビューアー: 小さい不具合など修正
 * 2022-02-20
   * お天気ビューアー: ウェザーニュース > 天気予報 > 近畿地方 を修正
   * お天気ビューアー: ウェザーニュース > 10日間天気 を追加 
-* 2022-02-19
-  * お天気ビューアー: スキンを更新
 <details><summary>...</summary>
 
+* 2022-02-19
+  * お天気ビューアー: スキンを更新
 * 2022-02-09
   * お天気ビューアー: データ取得間隔を15分（初期設定）に変更
   * お天気ビューアー: tenki.jpの花粉情報を試験的に導入
@@ -115,6 +118,6 @@ SHA256 `1d846f508b179ab9014f71cbd78474ca06efdab15b10706563540f588056751d`
 * [Weather Icons](https://erikflowers.github.io/weather-icons/)  
 * [Material Icons](https://fonts.google.com/icons) by [Google](https://github.com/google/material-design-icons)  
 * [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams (typeface designer)  
-<!-- * [JDWI-WIND](https://github.com/Jelle-Dekkers/JDWI) font by [Jelle Dekkers](https://github.com/Jelle-Dekkers)  -->
+* [JDWI-WIND](https://github.com/Jelle-Dekkers/JDWI) font by [Jelle Dekkers](https://github.com/Jelle-Dekkers)  
 * Weather data by [weather.com](https://weather.com/)
 * Weather images by [tenki.jp](https://tenki.jp), [Weathernews](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/), [Japan Meteorological Agency](https://www.jma.go.jp/)  
