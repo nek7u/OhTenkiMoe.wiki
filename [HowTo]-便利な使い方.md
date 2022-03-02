@@ -1,8 +1,9 @@
 * [フェードインを設定する](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BE%BF%E5%88%A9%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%95%E3%82%A7%E3%83%BC%E3%83%89%E3%82%A4%E3%83%B3%E3%82%92%E8%A8%AD%E5%AE%9A%E3%81%99%E3%82%8B)  
 * [フォントを変更する](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BE%BF%E5%88%A9%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%99%E3%82%8B)  
 * [フォントを登録する](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E4%BE%BF%E5%88%A9%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9#%E3%83%95%E3%82%A9%E3%83%B3%E3%83%88%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B)
+<!--
 * Y! リアルタイム震度ページを活用する
-
+-->
 　  
 ## フェードインを設定する
 1. フェードイン効果を設定して、デスクトップをスッキリさせるには  
