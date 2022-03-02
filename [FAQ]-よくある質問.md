@@ -19,7 +19,7 @@
 * [OhTenkiMoeについて](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#ohtenkimoe%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 * [トラブルシューティング](https://github.com/nek7u/OhTenkiMoe/wiki/%5BFAQ%5D-%E3%82%88%E3%81%8F%E3%81%82%E3%82%8B%E8%B3%AA%E5%95%8F#%E3%83%88%E3%83%A9%E3%83%96%E3%83%AB%E3%82%B7%E3%83%A5%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0)
 
-
+　 
 ## 基本的なこと
 **Q. Rainmeterとは何ですか？**  
 **A.** Microsoft Windowsで動作するデスクトップをカスタマイズするためのツール。時計、アプリケーションランチャー、システムモニターなどのスキンを読み込み、デスクトップに設置することができます。無料で利用できるオープンソース ソフトウェアです。 [Rainmeter.net](https://www.rainmeter.net/)  
