@@ -5,10 +5,11 @@
 
 　  
 ## フェードインを設定する
+1. フェードイン効果を設定して、デスクトップをスッキリさせるには  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fade_in.gif)  
-1. スキンを右クリックし、`スキンメニュー...`を左クリック \> `設定` \> `透過率` \> `フェードイン`を選択  
+2. スキンを右クリックし、`スキンメニュー...`を左クリック \> `設定` \> `透過率` \> `フェードイン`を選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fade_in01.png)  
-2. 再度、スキンを右クリックし、`スキンメニュー...`を左クリック \> `設定` \> `透過率` \> `90%`を選択  
+3. 再度、スキンを右クリックし、`スキンメニュー...`を左クリック \> `設定` \> `透過率` \> `90%`を選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fade_in02.png)
 
 　  
