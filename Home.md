@@ -3,25 +3,29 @@
 [![](https://github.com/nek7u/OhTenkiMoe/blob/main/w/images/home/preview_ohtenkimoe_thumb.png)](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe.png)  
 <details><summary>Wallpaper</summary>
 
-　  
+<p><br></p>
+
 [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)  
 [![Mount Fuji](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/mt.fuji.480x270.jpg)](https://unsplash.com/photos/u27Rrbs9Dwc)
 </details>
 
-　  
+<p><br></p>
+
 # OhTenkiMoe - お天気スキン
 
 A [Rainmeter](https://www.rainmeter.net/) Weather [skin](https://docs.rainmeter.net/manual/getting-started/#WhatIsASkin) for people living in **JAPAN**.  
 [Rainmeter](https://www.rainmeter.net/) is a desktop customization tool for Microsoft Windows.  
 
-　  
+<p><br></p>
+
 > ## Rainmeterとは  
 <!-- What is a Rainmeter? -->
 Microsoft Windows で動作するデスクトップ カスタマイズツールです。  
 時計やリソースモニターなどデスクトップに常時表示することができます。  
 初めての方は [reddit.com/r/Rainmeter/](https://www.reddit.com/r/Rainmeter/) にあるデスクトップのスクリーンショットが参考になるかもしれません。  
 
-　  
+<p><br></p>
+
 > ## OhTenkiMoeとは  
 <!-- What is a OhTenkiMoe? -->
 [Rainmeter](https://www.rainmeter.net/) 用のお天気スキン。  
@@ -46,13 +50,15 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 > 時間をピックアップして表示しているので、**12:00-15:00** の天気ではなく、**12:00-13:00**, **15:00-16:00**, **18:00-19:00** の天気である点に注意してください。
 </details>
 
-　  
+<p><br></p>
+
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
 * [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (643KB, GitHub.com)  
 SHA256 `e71c69a4867619973acdc52e5e8beda1bed04596aa27982cdc70d8bf8fcfe3bc`  
 
-　  
+<p><br></p>
+
 ### 使い方
 💡 お天気アイコンを`右クリック` \> `設定` \> `スキンのサイズ` で大きさを変更できます  
 <details><summary>🌏 場所を登録する方法</summary>
@@ -79,7 +85,8 @@ SHA256 `e71c69a4867619973acdc52e5e8beda1bed04596aa27982cdc70d8bf8fcfe3bc`
 
 </details>
 
-　  
+<p><br></p>
+
 ### 更新履歴  
 * 2022-03-02
   * コンテキストメニュー用のコードを書き換え
@@ -111,7 +118,8 @@ SHA256 `e71c69a4867619973acdc52e5e8beda1bed04596aa27982cdc70d8bf8fcfe3bc`
   * 初回リリース    
 </details>
 
-　  
+<p><br></p>
+
 ### クレジット
 * [Rainmeter](https://www.rainmeter.net/) by [Developer team](https://github.com/rainmeter), [Brian](https://github.com/brianferguson), [jsmorley](https://github.com/jsmorley), [Community](https://forum.rainmeter.net/)  
 * [Plugin ConfigActive](https://forum.rainmeter.net/viewtopic.php?p=149824), [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
