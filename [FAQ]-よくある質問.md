@@ -10,7 +10,8 @@
 ## 機能
 
 
-　  
+<p><br></p>
+
 **Q. **  
 **A.**  
 -->
@@ -33,31 +34,37 @@
 
 > ユーザーが投稿してるデスクトップのスクリーンショット [reddit.com/r/Rainmeter](https://www.reddit.com/r/Rainmeter/)  
 
-　  
+<p><br></p>
+
 **Q. スキンとは何ですか？**  
 **A.** スマートフォンのホーム画面に設置するウィジェットの様なもの。Rainmeterではこれらを`スキン`と呼びます。時計、アプリケーションランチャー、システムモニターなどのスキンがあります。プログラミングの知識がなくても、テキスト エディターで手軽に製作できます。
 
-　  
+<p><br></p>
+
 **Q. Rainmeterのスキンをインストールすると、パソコンに負荷がかかりませんか？**  
 **A.** インストールするスキン次第です。一般的にCPU使用率が高いのは`オーディオ ビジュアライザー`スキンです。`アニメーション`効果を多く使ったスキンも負荷が高いでしょう。スキン自体はそれほど知識がなくても製作・配布できることから、製作者の技量によるところも大きいです。  
 OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするように工夫してあり、一度試してみる価値はあると思います。  
 
-　  
+<p><br></p>
+
 **Q. Rainmeterはどこでダウンロードできますか？**  
 **A.** [Rainmeter.net](https://www.rainmeter.net/) からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/rainmeter/rainmeter?include_prereleases&label=Rainmeter&style=social)](https://www.rainmeter.net/)  
 
-　  
+<p><br></p>
+
 ## OhTenkiMoeについて
 <!-- What is a OhTenkiMoe? -->
 **Q. OhTenkiMoeとは何ですか？**  
 **A.** `週間天気` `雨雲レーダー`や`天気図`などをデスクトップに表示するためのRainmeter用スキンです  
 <details><summary>プレビュー</summary>
 
-　  
+<p><br></p>
+
 [![OhTenkiMoe Preview](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe_thumb.png)](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/preview_ohtenkimoe.png)  
 <details><summary>Wallpaper</summary>
 
-　  
+<p><br></p>
+
 [Mount Fuji](https://unsplash.com/photos/u27Rrbs9Dwc)  
 [![Mount Fuji](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/mt.fuji.480x270.jpg)](https://unsplash.com/photos/u27Rrbs9Dwc)
 </details> 
@@ -73,15 +80,18 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 > 時間をピックアップして表示しているので、**12:00-15:00** の天気ではなく、**12:00-13:00**, **15:00-16:00**, **18:00-19:00** の天気である点に注意してください。
 </details>
 
-　  
+<p><br></p>
+
 **Q. OhTenkiMoeはどこでダウンロードできますか？**  
 **A.** [OhTenkiMoe.rmskin](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)   
 
-　  
+<p><br></p>
+
 **Q. 天気はどこのデータを利用していますか？**  
 **A.**  お天気アイコン（週間天気・1時間ごとの天気・現在の天気）は [Weather.com](https://weather.com/ja-JP/weather/today/), お天気ビューアー（天気図・雨雲レーダーなど）は [tenki.jp](https://tenki.jp/), [ウェザーニュース](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/kishou-saigai/), [気象庁](https://www.jma.go.jp/)  
 
-　  
+<p><br></p>
+
 **Q. お天気ビューアーには何が表示できますか？**  
 **A.** 天気図・雨雲レーダー・天気予報など、お天気ビューアーの右クリックから選択できます  
 <details><summary>tenki.jp</summary>
@@ -97,7 +107,8 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_nhk.png)
 </details>
 
-　  
+<p><br></p>
+
 **Q. お天気アイコンのツールチップに表示されるデータ(weather.com)の単位などについて教えてください**  
 **A.** 以下を参考にしてください  
 |データ|単位|Units of Measure|
@@ -118,19 +129,23 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 
 <details><summary>参考）気象庁 時間帯別の表現・呼び方</summary>
 
-　  
+<p><br></p>
+
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/jma_time_seg.png)
 </details>
 
-　  
+<p><br></p>
+
 **Q. 地域や地点はどうやって設定しますか？**  
 **A.** お天気アイコンを右クリックし、`登録地`を左クリック、`登録地の編集`を左クリックします。詳しくは [場所を登録する方法](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9#%E5%A0%B4%E6%89%80%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95) を参照してください  
 
-　  
+<p><br></p>
+
 **Q. 郵便番号や市区町村や地名で天気予報の場所を登録できますか？**  
 **A.** できません。緯度・経度の座標（例 35.6896,139.6983）のみ対応してます。  
 
-　  
+<p><br></p>
+
 **Q. スキンのフォルダー`Icon.Daily.1`の`1`は何を意味してますか？**  
 **A.** スキンの右クリックから`スキン フォルダーを開く`を選択すると、ファイル エクスプローラーが表示されます。フォルダーをコピーし設定することで、複数のお天気アイコンやお天気ビューアーを同時にデスクトップに表示できます。フォルダー名を`Icon.Daily.2` `Icon.Daily.3`とするためです。自宅と学校や勤務先など複数表示すると便利かもしれません。  
 <details><summary>参考画像</summary>
@@ -138,10 +153,12 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/skin_folder_no.png)
 </details>
 
-　  
+<p><br></p>
+
 **Q. OhTenkiMoeスキンについて質問や要望があります**  
 **A.** 質問や要望や不具合報告などは[こちら(Issues)](https://github.com/nek7u/OhTenkiMoe/issues)の`New issue`ボタンからお願いします。(GitHubのアカウントが必要)  
-　  
+<p><br></p>
+
 ## トラブルシューティング
 
 **Q. お天気ビューアーに画像が反映されません**  
@@ -151,7 +168,8 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_refresh.png)  
 </details>
 
-　  
+<p><br></p>
+
 **Q. `登録地の編集` `ブックマークの編集` をクリックしてもテキスト エディター が起動しない**  
 **A.** デスクトップ右下の![Rainmeter](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/misc/rainmeter24.png)アイコンをクリックし、Rainmeterの管理 ウィンドウで`設定`タブを選択してください。次に `...`ボタンからテキスト エディターを指定してください。 例）`C:\Windows\System32\notepad.exe`  
 <details><summary>参考画像</summary>
@@ -163,7 +181,8 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 > **登録地, ブックマーク, フォント, 曜日のテキスト色, 気温のテキスト色の設定ファイル**  
 > `Rainmeter\Skins\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc`  
 
-　  
+<p><br></p>
+
 **Q. スキンの文字や画像がぼやけるのはなぜですか？**  
 **A.** 基本的に**2560x1440, 4K**などの（1920x1080を超える）ディスプレイではRainmeterスキンの文字や画像は**ぼやけて表示**されます。（拡大鏡でズームインするのに似ている）これはWindowsの設定によるものです。（対策あり）  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/win10_settings_scaling.png)  
@@ -181,7 +200,8 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 
 <details><summary>⚙️ 高 DPI用設定を有効にするには:bangbang:</summary>
 
-　  
+<p><br></p>
+
 > 💡 アプリケーションのスケーリング（拡大縮小）をWindows OSに任せるか、アプリケーション自体が行うかの設定
 
 4Kディスプレイなど高 DPI ディスプレイ環境では、Windows OSのスケーリング（拡大縮小）設定を検知しない(DPI Unaware)アプリケーション（Rainmeterなど）はもれなくWindowsによって拡大描写されます。（拡大鏡でズームインする、JPGやPNGなどの画像ファイルを大きくするのに似ている）  
