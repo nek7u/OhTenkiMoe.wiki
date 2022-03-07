@@ -4,7 +4,8 @@
 <!--
 * Y! リアルタイム震度ページを活用する
 -->
-　  
+<p><br></p>
+
 ## フェードインを設定する
 1. フェードイン効果を設定して、デスクトップをスッキリさせるには  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fade_in.gif)  
@@ -13,7 +14,8 @@
 3. 再度、スキンを右クリックし、`スキンメニュー...`を左クリック \> `設定` \> `透過率` \> `90%`を選択  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fade_in02.png)
 
-　  
+<p><br></p>
+
 ## フォントを変更する
 お天気アイコンのフォントは簡単に変更できます。  
 1. お天気アイコンを右クリックし、`日付や時刻`を左クリック  
@@ -23,7 +25,8 @@
 3. **日付**のフォントを変更する場合は**和文フォント**から選択してください  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list03.png)  
 
-　  
+<p><br></p>
+
 ## フォントを登録する
 パソコンにインストールされているフォントをコンテキスト メニューに登録しておくことができます。
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list04.png)  
@@ -36,4 +39,6 @@
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list07.png)  
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/fonts_list08.png)  
-　  
+
+<p><br></p>
+
