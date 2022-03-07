@@ -71,3 +71,5 @@
 * スキンを右クリックし、`設定`を左クリック、 `スキンのサイズ`を左クリックでメニューから大きさを選択  
 <!-- ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/skin_size_contextmenu.png)  -->
 
+<p><br></p>
+
