@@ -131,3 +131,5 @@ SHA256 `e71c69a4867619973acdc52e5e8beda1bed04596aa27982cdc70d8bf8fcfe3bc`
 * [JDWI-WIND](https://github.com/Jelle-Dekkers/JDWI) font by [Jelle Dekkers](https://github.com/Jelle-Dekkers)  
 * Weather data by [weather.com](https://weather.com/)
 * Weather images by [tenki.jp](https://tenki.jp), [Weathernews](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/), [Japan Meteorological Agency](https://www.jma.go.jp/)  
+
+<p><br></p>
