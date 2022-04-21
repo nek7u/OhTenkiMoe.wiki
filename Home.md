@@ -135,7 +135,8 @@ SHA256 `a2215f20cff79e196ed95b8ee9cf7548771a63da0e01658576922bab3e5c4178`
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
 * [Weather Icons](https://erikflowers.github.io/weather-icons/)  
 * [Material Icons](https://fonts.google.com/icons) by [Google](https://github.com/google/material-design-icons)  
-* [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams (typeface designer)  * Weather data by [weather.com](https://weather.com/)
+* [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams (typeface designer)  
+* Weather data by [weather.com](https://weather.com/)
 * Weather images by [tenki.jp](https://tenki.jp), [Weathernews](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/), [Japan Meteorological Agency](https://www.jma.go.jp/)  
 
 <p><br></p>
