@@ -140,7 +140,7 @@ SHA256 `26dd785adc63918bafbc659211f3760274f65eb033fa3e48760e8ce057fb07af`
 * [Plugin Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)  
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
 * [Weather Icons](https://erikflowers.github.io/weather-icons/)  
-* [Material Icons](https://fonts.google.com/icons) by [Google](https://github.com/google/material-design-icons)  
+* [Material Icons](https://fonts.google.com/icons), [Roboto](https://github.com/googlefonts/roboto) font by [Google](https://github.com/google/material-design-icons)  
 * [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams (typeface designer)  
 * Weather data by [weather.com](https://weather.com/)
 * Weather images by [tenki.jp](https://tenki.jp), [Weathernews](https://weathernews.jp/), [NHK](https://www.nhk.or.jp/), [Japan Meteorological Agency](https://www.jma.go.jp/)  
