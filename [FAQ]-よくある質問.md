@@ -96,7 +96,7 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 **A.** 天気図・雨雲レーダー・天気予報など、お天気ビューアーの右クリックから選択できます  
 <details><summary>tenki.jp</summary>
 
-![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/veiwer_jwa.png)
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_jwa.png)
 </details>
 <details><summary>ウェザーニュース</summary>
 
@@ -105,6 +105,10 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 <details><summary>NHK</summary>
 
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_nhk.png)
+</details>
+<details><summary>気象庁</summary>
+
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/faq/viewer_jma.png)
 </details>
 
 <p><br></p>
@@ -145,6 +149,21 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 **A.** できません。緯度・経度の座標（例 35.6896,139.6983）のみ対応してます。  
 
 <p><br></p>
+
+**Q. お天気アイコンで変更可能なフォントのサイズの単位は何ですか？**  
+**A.** フォントのサイズは お天気アイコンを右クリック > `日付や時刻` `気温`など > `フォントのサイズ`から変更できます。  
+|項目|単位|設定場所|
+|:-|:-|:-|
+|フォントのサイズ|point (ポイント)|お天気アイコンを右クリック > `日付や時刻` `気温`など > `フォントのサイズ`|
+|アイコンのサイズ|point (ポイント)|お天気アイコンを右クリック > `設定` > `アイコンのサイズ`|
+|アイコンの間隔|pixel (ピクセル)|お天気アイコンを右クリック > `設定` > `アイコンの間隔`|
+
+> 💡 コンテキスト メニューの**28**や**32**はスキンのサイズが **100%** のときの数字が表示されています。  
+> フォントのサイズ **28 point**、スキンのサイズ **50%** の場合、表示サイズは **14 point** となります。  
+> なお、ディスプレイのサイズが **1920x1080(96dpi)** の環境では フォントのサイズ **16 point** は **12 pixel** `12 = 16 x 0.75` になるそうです。  
+
+<p><br></p>
+
 
 **Q. スキンのフォルダー`Icon.Daily.1`の`1`は何を意味してますか？**  
 **A.** スキンの右クリックから`スキン フォルダーを開く`を選択すると、ファイル エクスプローラーが表示されます。フォルダーをコピーし設定することで、複数のお天気アイコンやお天気ビューアーを同時にデスクトップに表示できます。フォルダー名を`Icon.Daily.2` `Icon.Daily.3`とするためです。自宅と学校や勤務先など複数表示すると便利かもしれません。  
