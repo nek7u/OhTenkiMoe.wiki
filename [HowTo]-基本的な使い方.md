@@ -17,6 +17,9 @@
 1. ダウンロードした`OhTenkiMoe.rmskin`ファイルをダブルクリック  
 2. スキンインストーラーで<kbd>インストール</kbd>ボタンをクリック  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/installing01.png)  
+> 💡 その他のインストール方法
+> * Rainmeterをポータル版でインストールしている場合は、`Rainmeter.exe`と同じフォルダにある`SkinInstaller.exe`に`OhTenkiMoe.rmskin`ファイルをドラッグ&ドロップしてください。  
+> * `OhTenkiMoe.rmskin`のファイル名を`OhTenkiMoe.rmskin.zip`に変更し、ファイルを解凍して利用することもできます。
 
 <p><br></p>
 
