@@ -32,8 +32,11 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 デスクトップに週間天気や雨雲レーダーなどを表示します。
 
 ### 1. お天気アイコン  
-![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.daily.png)
-
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.daily.png)  
+<!--
+> **アイコンのデザイン**  
+![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/icon_design.png)  
+-->
 ### 2. お天気ビューアー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/viewer.png)
 
