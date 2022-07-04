@@ -145,7 +145,7 @@ SHA256 `b98af01ed27fa6c92fa6b088247668af51141306c68bf68d5911af53e7068348`
 * [Plugin ConfigActive](https://forum.rainmeter.net/viewtopic.php?p=149824), [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
 * [Plugin Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)  
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
-* [Weather Icons](https://erikflowers.github.io/weather-icons/)  
+* [Weather Icons](https://erikflowers.github.io/weather-icons/)<!--, [QWeather Icons](https://github.com/qwd/Icons)-->  
 * [Material Icons](https://fonts.google.com/icons), [Roboto](https://github.com/googlefonts/roboto) font by [Google](https://github.com/google/material-design-icons)  
 * [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams (typeface designer)  
 * Weather data by [weather.com](https://weather.com/)
