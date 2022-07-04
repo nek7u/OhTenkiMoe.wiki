@@ -33,10 +33,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ### 1. お天気アイコン  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/icon.daily.png)  
-<!--
 > **アイコンのデザイン**  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/howto/icon_design.png)  
--->
 ### 2. お天気ビューアー  
 ![](https://raw.githubusercontent.com/nek7u/OhTenkiMoe/main/w/images/home/viewer.png)
 
@@ -57,8 +55,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
-* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (718 KB, GitHub.com)  
-SHA256 `b98af01ed27fa6c92fa6b088247668af51141306c68bf68d5911af53e7068348`  
+* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (776 KB, GitHub.com)  
+SHA256 `aa5d85f0300858affa617afa8c43d7ce0c7a7df9cb48bfe46212d5865be3ca80`  
 
 <p><br></p>
 
@@ -91,15 +89,17 @@ SHA256 `b98af01ed27fa6c92fa6b088247668af51141306c68bf68d5911af53e7068348`
 <p><br></p>
 
 ### 更新履歴  
+* 2022-07-05
+  * お天気アイコン: アイコンのデザインを追加  
 * 2022-07-02
   * お天気アイコン: 調整
   * お天気ビューアー: 調整
+<details><summary>...</summary>
+
 * 2022-05-28
   * お天気アイコン: Roboto Condensed フォント追加
   * お天気アイコン: コンテキストメニューの調整
   * お天気ビューアー: 調整
-<details><summary>...</summary>
-
 * 2022-05-03
   * お天気アイコン: 時刻のコロン`:`を上下中央揃えに表示
 * 2022-04-12
@@ -145,7 +145,7 @@ SHA256 `b98af01ed27fa6c92fa6b088247668af51141306c68bf68d5911af53e7068348`
 * [Plugin ConfigActive](https://forum.rainmeter.net/viewtopic.php?p=149824), [Advanced context menus](https://forum.rainmeter.net/viewtopic.php?t=20050) by [jsmorley](https://github.com/jsmorley)  
 * [Plugin Mouse.dll](https://github.com/NighthawkSLO/Mouse.dll) by [NighthawkSLO](https://github.com/NighthawkSLO)  
 * [json.lua](https://github.com/rxi/json.lua) by [rxi](https://github.com/rxi)  
-* [Weather Icons](https://erikflowers.github.io/weather-icons/)<!--, [QWeather Icons](https://github.com/qwd/Icons)-->  
+* [Weather Icons](https://erikflowers.github.io/weather-icons/), [QWeather Icons](https://github.com/qwd/Icons)  
 * [Material Icons](https://fonts.google.com/icons), [Roboto](https://github.com/googlefonts/roboto) font by [Google](https://github.com/google/material-design-icons)  
 * [Nunito](https://github.com/googlefonts/nunito) font by Vernon Adams (typeface designer)  
 * Weather data by [weather.com](https://weather.com/)
