@@ -55,8 +55,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
-* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (776 KB, GitHub.com)  
-SHA256 `aa5d85f0300858affa617afa8c43d7ce0c7a7df9cb48bfe46212d5865be3ca80`  
+* [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (793 KB, GitHub.com)  
+SHA256 `8b8e20c167d99f96342c61d21dfb54d21028cccd80f7e024a7a0b6476ceac1fa`  
 
 <p><br></p>
 
@@ -89,13 +89,17 @@ SHA256 `aa5d85f0300858affa617afa8c43d7ce0c7a7df9cb48bfe46212d5865be3ca80`
 <p><br></p>
 
 ### 更新履歴  
+* 2022-07-16
+  * お天気アイコン: 調整
+  * お天気ビューアー: 調整
+  * カラースウォッチを追加
 * 2022-07-05
   * お天気アイコン: アイコンのデザインを追加  
+<details><summary>...</summary>
+
 * 2022-07-02
   * お天気アイコン: 調整
   * お天気ビューアー: 調整
-<details><summary>...</summary>
-
 * 2022-05-28
   * お天気アイコン: Roboto Condensed フォント追加
   * お天気アイコン: コンテキストメニューの調整
