@@ -57,6 +57,7 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
 * [**OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (798 KB, GitHub.com)  
 SHA256 `99d2811bfb7d589a5fdd22b3909c32a16bb8a2c07ab0409eb10b93153ee21707`  
+> **設定ファイルが新しくなりました。** 登録地やブックマークは `Rainmeter\Skins\@Backup\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc` を参考に**再設定**してください。（アップデートする場合）  
 
 <p><br></p>
 
@@ -93,7 +94,7 @@ SHA256 `99d2811bfb7d589a5fdd22b3909c32a16bb8a2c07ab0409eb10b93153ee21707`
   * お天気アイコン: 調整
   * お天気ビューアー: 調整
   * カラースウォッチをアップデート  
-  * **設定ファイルが新しくなりました。** `登録地`や`ブックマーク`は `Rainmeter\Skins\@Backup\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc` を参考に再設定してください。（アップデートする場合）
+  * **設定ファイルが新しくなりました。** `登録地`や`ブックマーク`は `Rainmeter\Skins\@Backup\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc` を参考に**再設定**してください。（アップデートする場合）
 * 2022-07-17
   * お天気アイコン: 調整
   * お天気ビューアー: 調整
