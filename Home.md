@@ -63,7 +63,7 @@ SHA256 `f6747eda555a39726ac28b684512658aeaa97d97c7ada09729d8a94f901c95cc`
 <p><br></p>
 
 ### 使い方
-💡 お天気アイコンを`右クリック` \> `設定` \> `スキンのサイズ` で大きさを変更できます  
+💡 お天気アイコンを`右クリック` \> `スキンのサイズ` で大きさを変更できます  
 <details><summary>🌏 場所を登録する方法</summary>
 
 1. [Google Map](https://www.google.com/maps) をWebブラウザで開く  
