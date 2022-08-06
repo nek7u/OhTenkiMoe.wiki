@@ -55,8 +55,8 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 
 ### ダウンロード  
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
-* [📦 **OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (810 KB, GitHub.com)  
-SHA256 `f6747eda555a39726ac28b684512658aeaa97d97c7ada09729d8a94f901c95cc`  
+* [📦 **OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (812 KB, GitHub.com)  
+SHA256 `354a106914b9301c818f3cb3d0f381597a1ef8a2d2825b6559aeb505605ae1cb`  
 > **2022-07-24** **設定ファイルが新しくなりました。**  
 > `登録地`や`ブックマーク`は `Rainmeter\Skins\@Backup\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc` を参考に**再設定**してください。（アップデートした場合）  
 
@@ -91,19 +91,24 @@ SHA256 `f6747eda555a39726ac28b684512658aeaa97d97c7ada09729d8a94f901c95cc`
 <p><br></p>
 
 ### 更新履歴  
+* 2022-08-06
+  * お天気アイコン: 調整
+  * お天気ビューアー: 調整
+  * カラースウォッチ: 色見本を追加  
 * 2022-07-30
   * お天気アイコン: 調整
   * お天気ビューアー: 調整
   * カラースウォッチ: すべてのコードを書き直した  
   * カラースウォッチ: いくつか機能を追加  
+
+
+<details><summary>...</summary>
+
 * 2022-07-24
   * お天気アイコン: 調整
   * お天気ビューアー: 調整
   * カラースウォッチをアップデート  
   * **設定ファイルが新しくなりました。** `登録地`や`ブックマーク`は `Rainmeter\Skins\@Backup\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc` を参考に**再設定**してください。（アップデートした場合）
-
-<details><summary>...</summary>
-
 * 2022-07-17
   * お天気アイコン: 調整
   * お天気ビューアー: 調整
