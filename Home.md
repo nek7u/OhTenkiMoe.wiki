@@ -57,6 +57,9 @@ Microsoft Windows で動作するデスクトップ カスタマイズツール�
 <!-- * [Rainmeter](https://www.rainmeter.net) - アプリケーション本体  -->
 * [📦 **OhTenkiMoe.rmskin**](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin) (812 KB, GitHub.com)  
 SHA256 `7dcfaf390387c693a6b41175052d577e39b4607441e60a32094b8d05d730c163`  
+
+> 📍 デフォルトのスキン インストール場所  
+> &nbsp;&nbsp;`C:\Users\%UserName%\Documents\Rainmeter\Skins\OhTenkiMoe`  
 <!--
 > **2022-07-24** **設定ファイルが新しくなりました。**  
 > `登録地`や`ブックマーク`は `Rainmeter\Skins\@Backup\OhTenkiMoe\@Resources\Languages\Preferences.ja-JP.inc` を参考に**再設定**してください。（アップデートした場合）  
