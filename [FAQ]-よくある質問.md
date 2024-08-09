@@ -83,7 +83,8 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 <p><br></p>
 
 **Q. OhTenkiMoeはどこでダウンロードできますか？**  
-**A.** [OhTenkiMoe.rmskin](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)からダウンロードしてください [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)   
+**A.** [~~OhTenkiMoe.rmskin~~](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)~~からダウンロードしてください~~ [![GitHub release (latest by date including pre-releases)](https://img.shields.io/github/v/release/nek7u/OhTenkiMoe?include_prereleases&label=OhTenkiMoe&style=social)](https://github.com/nek7u/OhTenkiMoe/releases/latest/download/OhTenkiMoe.rmskin)   
+⭐ このスキンの更新・メンテナンスは終了しました。新たに[OhTenki Japan](https://github.com/nek7u/OhTenki-Japan/wiki)を公開していますので、こちらをご利用ください。  
 
 <p><br></p>
 
