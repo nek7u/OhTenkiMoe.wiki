@@ -233,7 +233,7 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 |スケーリング**不可**スキン|大きく表示、ぼやける|**小さく表示、ぼやけない**|
 
 
-<details><summary>⚙️ 高 DPI用設定を有効にするには:bangbang:</summary>
+<details><summary>⚙️ 高 DPI用設定を有効にするには</summary>
 
 <p><br></p>
 
