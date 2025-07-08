@@ -156,7 +156,7 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 
 <p><br></p>
 
-**Q. お天気アイコン Nowのツールチップの空気質(Air Quality)について知りたい**  
+**Q. お天気アイコン Nowのツールチップ 空気質(Air Quality)について知りたい**  
 **A.** AQI(Air Quality Index)は 1-6 の範囲(EPA)で数字が小さいほど空気がきれいであることを示します。  
 |項目|Description|Wikipediaリンク| 
 |:-:|:-|:-|
