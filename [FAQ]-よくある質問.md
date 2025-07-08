@@ -119,6 +119,16 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 
 <p><br></p>
 
+**Q. 地域や地点はどうやって設定しますか？**  
+**A.** お天気アイコンを右クリックし、`登録地`を左クリック、`登録地の編集`を左クリックします。詳しくは [場所を登録する方法](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9#%E5%A0%B4%E6%89%80%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95) を参照してください  
+
+<p><br></p>
+
+**Q. 郵便番号や市区町村や地名で天気予報の場所を登録できますか？**  
+**A.** できません。緯度・経度の座標（例 35.6896,139.6983）のみ対応してます。  
+
+<p><br></p>
+
 **Q. お天気アイコンのツールチップに表示されるデータ(weather.com)の単位などについて教えてください**  
 **A.** 以下を参考にしてください  
 |データ|単位|Units of Measure|
@@ -146,13 +156,18 @@ OhTenkiMoeスキンはパソコンへの負荷をできるだけ低くするよ�
 
 <p><br></p>
 
-**Q. 地域や地点はどうやって設定しますか？**  
-**A.** お天気アイコンを右クリックし、`登録地`を左クリック、`登録地の編集`を左クリックします。詳しくは [場所を登録する方法](https://github.com/nek7u/OhTenkiMoe/wiki/%5BHowTo%5D-%E5%9F%BA%E6%9C%AC%E7%9A%84%E3%81%AA%E4%BD%BF%E3%81%84%E6%96%B9#%E5%A0%B4%E6%89%80%E3%82%92%E7%99%BB%E9%8C%B2%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95) を参照してください  
+**Q. お天気アイコン Nowのツールチップの空気質(Air Quality)について知りたい**  
+**A.** AQI(Air Quality Index)は 1-6 の範囲(EPA)で数字が小さいほど空気がきれいであることを示します。  
+|項目|Description|Wikipediaリンク| 
+|:-:|:-|:-|
+AQI|Air Quality Index|[空気質指数](https://ja.wikipedia.org/wiki/%E7%A9%BA%E6%B0%97%E8%B3%AA%E6%8C%87%E6%95%B0)
+PM2.5|Particulate matter less than 2.5 microns|[PM2.5](https://ja.wikipedia.org/wiki/%E7%B2%92%E5%AD%90%E7%8A%B6%E7%89%A9%E8%B3%AA)
+PM10|Particulate matter less than 10 microns|[PM10](https://ja.wikipedia.org/wiki/%E7%B2%92%E5%AD%90%E7%8A%B6%E7%89%A9%E8%B3%AA)
+O3|Ozone|[オゾン](https://ja.wikipedia.org/wiki/%E3%82%AA%E3%82%BE%E3%83%B3)
+CO|Carbon Monoxide|[一酸化炭素](https://ja.wikipedia.org/wiki/%E4%B8%80%E9%85%B8%E5%8C%96%E7%82%AD%E7%B4%A0)
+SO2|Sulfur Dioxide|[二酸化硫黄](https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%85%B8%E5%8C%96%E7%A1%AB%E9%BB%84)
+NO2|Nitrogen Dioxide|[二酸化窒素](https://ja.wikipedia.org/wiki/%E4%BA%8C%E9%85%B8%E5%8C%96%E7%AA%92%E7%B4%A0)
 
-<p><br></p>
-
-**Q. 郵便番号や市区町村や地名で天気予報の場所を登録できますか？**  
-**A.** できません。緯度・経度の座標（例 35.6896,139.6983）のみ対応してます。  
 
 <p><br></p>
 
