@@ -1,6 +1,7 @@
 > [!IMPORTANT]
 > **We've Moved!**
 > OhTenkiMoe wiki is now a [OhTenki Japan](https://github.com/nek7u/OhTenki-Japan/wiki).  
+> [OhTenki Japan](https://github.com/nek7u/OhTenki-Japan/wiki)に変わりました  
 
 <p><br></p>
 
